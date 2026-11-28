@@ -164,7 +164,7 @@
    "cour": "Loi",
    "badge": "KUG 1907",
    "ref": "Kunsturhebergesetz (KUG, loi sur le droit d'auteur des œuvres d'art et de la photographie), 9 janvier 1907, §§ 22 et 23",
-   "fr": "KUG, 1907",
+   "fr": "Kunsturhebergesetz",
    "doc": "En 1898, deux photographes s'introduisent dans la chambre mortuaire du chancelier Bismarck et photographient le corps. Faute de texte, le Reichsgericht (Cour suprême du Reich) ne peut les sanctionner que pour violation de domicile. La loi de 1907 réagit. § 22 : « Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden. » (Les portraits ne peuvent être diffusés ou exposés publiquement qu'avec le consentement de la personne représentée.) § 23 al. 1 n° 1 : sans consentement, peuvent être diffusés les « Bildnisse aus dem Bereiche der Zeitgeschichte » (portraits relevant de l'histoire contemporaine), sauf si un intérêt légitime de la personne s'y oppose (§ 23 al. 2).",
    "questions": [
     "Quelle est la règle, quelle est l'exception ?",
@@ -189,8 +189,7 @@
      "label": "§ 23 KUG",
      "url": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
     }
-   ],
-   "fr_trad": "loi sur le droit d'auteur sur les œuvres d'art et la photographie, 1907"
+   ]
   },
   {
    "id": 2,
@@ -760,7 +759,7 @@
    "cour": "BGH",
    "badge": "BGH 1994",
    "ref": "BGH, 15 novembre 1994, VI ZR 56/94, BGHZ 128, 1 (Caroline, interview inventée)",
-   "fr": "Caroline (interview inventée)",
+   "fr": "Caroline (erfundenes Interview)",
    "doc": "Un magazine publie une interview exclusive, entièrement inventée, de Caroline de Monaco. Les juges du fond accordent une indemnité modeste. Le magazine a vendu beaucoup plus d'exemplaires grâce à cette couverture.",
    "questions": [
     "L'indemnité doit-elle seulement donner satisfaction à la victime, ou aussi viser l'avenir ?",
@@ -781,7 +780,8 @@
      "label": "BGH VI ZR 246/12 (Open Legal Data)",
      "url": "https://de.openlegaldata.io/case/bgh-2014-04-29-vi-zr-24612"
     }
-   ]
+   ],
+   "fr_trad": "interview inventée"
   },
   {
    "id": 18,
@@ -794,7 +794,7 @@
    "cour": "BGH",
    "badge": "BGH 1995",
    "ref": "BGH, 19 décembre 1995, VI ZR 15/95, BGHZ 131, 332 (Caroline, jardin d'un restaurant)",
-   "fr": "Caroline (jardin du restaurant)",
+   "fr": "Caroline (Gartenlokal)",
    "doc": "Caroline de Monaco est photographiée au téléobjectif avec un acteur, au fond du jardin d'un restaurant de Saint-Rémy-de-Provence ; d'autres photos la montrent au marché, à cheval, à vélo. À l'époque, elle est considérée comme une « personne absolue de l'histoire contemporaine » (absolute Person der Zeitgeschichte), dont l'image peut en principe être diffusée sans consentement (§ 23 KUG, pièce 1).",
    "questions": [
     "Une figure publique doit-elle tout tolérer dès qu'elle sort de chez elle ?",
@@ -819,7 +819,8 @@
      "label": "§ 23 KUG",
      "url": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
     }
-   ]
+   ],
+   "fr_trad": "jardin du restaurant"
   },
   {
    "id": 19,
@@ -935,7 +936,7 @@
    "cour": "Europe",
    "badge": "CEDH 2004",
    "ref": "CEDH, 24 juin 2004, von Hannover c. Allemagne (n° 1), req. n° 59320/00",
-   "fr": "von Hannover n° 1",
+   "fr": "von Hannover Nr. 1",
    "doc": "Après Caroline II (pièce 20), Caroline de Hanovre (même personne, mariée au prince Ernst August de Hanovre) saisit la Cour européenne des droits de l'homme contre l'Allemagne. Elle n'exerce aucune fonction officielle ; les photos la montrent dans sa vie quotidienne.",
    "questions": [
     "Quel article de la Convention est invoqué ? Pourquoi un litige entre elle et des éditeurs engage-t-il l'État (pensez aux obligations positives) ?",
@@ -960,7 +961,8 @@
      "label": "HUDOC 001-61853",
      "url": "https://hudoc.echr.coe.int/eng?i=001-61853"
     }
-   ]
+   ],
+   "fr_trad": "von Hannover c. Allemagne n° 1"
   },
   {
    "id": 23,
@@ -1047,7 +1049,7 @@
    "cour": "BVerfG",
    "badge": "BVerfG 2007",
    "ref": "BVerfG, 13 février 2007, 1 BvR 421/05, BVerfGE 117, 202 (heimlicher Vaterschaftstest, « test de paternité secret »)",
-   "fr": "test de paternité secret",
+   "fr": "heimlicher Vaterschaftstest",
    "doc": "Un père fait analyser en secret l'ADN de l'enfant ; le test exclut sa paternité. Les tribunaux refusent d'utiliser ce test comme preuve dans l'action en contestation de paternité, et aucune autre voie ne lui permet de savoir sans détruire le lien juridique.",
    "questions": [
     "Quel droit de l'enfant est en cause (pensez à la pièce 14) ?",
@@ -1072,7 +1074,8 @@
      "label": "§ 1598a BGB",
      "url": "https://www.gesetze-im-internet.de/bgb/__1598a.html"
     }
-   ]
+   ],
+   "fr_trad": "test de paternité secret"
   },
   {
    "id": 26,
@@ -1158,7 +1161,7 @@
    "cour": "BVerfG",
    "badge": "BVerfG 2008",
    "ref": "BVerfG, 26 février 2008, 2 BvR 392/07, BVerfGE 120, 224 (Geschwisterinzest, « inceste entre frère et sœur »)",
-   "fr": "inceste entre frère et sœur",
+   "fr": "Geschwisterinzest",
    "doc": "Un frère et une sœur, qui ne se sont connus qu'adultes, ont eu des enfants ensemble. Le frère est condamné en vertu du § 173 StGB (Code pénal), qui punit les relations sexuelles entre frère et sœur. Il invoque son droit à l'autodétermination sexuelle.",
    "questions": [
     "La vie sexuelle relève-t-elle en principe du noyau le plus protégé de la vie privée ?",
@@ -1183,7 +1186,8 @@
      "label": "§ 173 StGB",
      "url": "https://www.gesetze-im-internet.de/stgb/__173.html"
     }
-   ]
+   ],
+   "fr_trad": "inceste entre frère et sœur"
   },
   {
    "id": 29,
@@ -1231,7 +1235,7 @@
    "cour": "BVerfG",
    "badge": "BVerfG 2008",
    "ref": "BVerfG, 11 mars 2008, 1 BvR 2074/05 e. a., BVerfGE 120, 378 ; BVerfG, 18 décembre 2018, 1 BvR 142/15, BVerfGE 150, 244 (Kennzeichenerfassung, « lecture automatisée des plaques »)",
-   "fr": "lecture des plaques",
+   "fr": "Kennzeichenerfassung",
    "doc": "Des lois de Länder autorisent la police à lire automatiquement les plaques d'immatriculation et à les comparer à des fichiers de recherche. Si la plaque ne correspond à rien (pas de « Treffer », pas de concordance), elle est aussitôt effacée.",
    "questions": [
     "La plaque est visible de tous : où est l'atteinte à la vie privée ?",
@@ -1256,7 +1260,8 @@
      "label": "BVerfGE 120, 378 (servat)",
      "url": "https://www.servat.unibe.ch/dfr/bv120378.html"
     }
-   ]
+   ],
+   "fr_trad": "lecture automatisée des plaques"
   },
   {
    "id": 31,
@@ -1343,7 +1348,7 @@
    "cour": "Europe",
    "badge": "CEDH (GC) 2012",
    "ref": "CEDH (Grande Chambre), 7 février 2012, von Hannover c. Allemagne (n° 2), req. n° 40660/08 et 60641/08",
-   "fr": "von Hannover n° 2",
+   "fr": "von Hannover Nr. 2",
    "doc": "Caroline et son mari attaquent Caroline III (pièce 27), qui a admis la photo de vacances liée à la maladie du prince Rainier. La Grande Chambre (17 juges) dresse la liste des éléments à mettre en balance.",
    "questions": [
     "Énumérez les éléments que la Cour met en balance (contribution au débat, notoriété, comportement antérieur, contenu et forme de la publication, circonstances de la prise de vue).",
@@ -1372,7 +1377,8 @@
      "label": "BGH VI ZR 9/14 (Open Legal Data)",
      "url": "https://de.openlegaldata.io/case/bgh-2014-11-11-vi-zr-914"
     }
-   ]
+   ],
+   "fr_trad": "von Hannover c. Allemagne n° 2"
   },
   {
    "id": 34,
@@ -1420,7 +1426,7 @@
    "cour": "BVerfG",
    "badge": "BVerfG 2017",
    "ref": "BVerfG, 10 octobre 2017, 1 BvR 2019/16, BVerfGE 147, 1 (Dritte Option, « troisième option »)",
-   "fr": "troisième option",
+   "fr": "Dritte Option",
    "doc": "Une personne intersexuée demande que son acte de naissance porte une mention autre que « féminin » ou « masculin ». La loi sur l'état civil ne prévoit que ces deux mentions ou l'absence de mention.",
    "questions": [
     "Le sexe auquel une personne s'identifie fait-il partie de sa personnalité ?",
@@ -1441,7 +1447,8 @@
      "label": "BVerfGE 147, 1 (servat)",
      "url": "https://www.servat.unibe.ch/dfr/bv147001.html"
     }
-   ]
+   ],
+   "fr_trad": "troisième option"
   },
   {
    "id": 36,
@@ -1524,7 +1531,7 @@
    "cour": "BGH",
    "badge": "BGH 2020",
    "ref": "BGH, 27 juillet 2020, VI ZR 405/18, BGHZ 226, 285 (déréférencement Google) ; OLG Francfort, 6 septembre 2018",
-   "fr": "déréférencement Google",
+   "fr": "Google-Auslistung",
    "doc": "L'ancien directeur du service régional d'une grande association caritative (Arbeiter-Samariter-Bund, Hesse centrale), qui a connu en 2011 un déficit d'environ un million d'euros, demande à Google de ne plus afficher, pour son nom, des articles de 2011 et 2012 relatant qu'il s'était mis en arrêt maladie au moment de la crise. Repère : art. 17 RGPD (en allemand, Art. 17 DSGVO), « droit à l'effacement » ; CJUE, Google Spain, 13 mai 2014.",
    "questions": [
     "Sur quel article du RGPD repose la demande ? Que permet-il d'obtenir ?",
@@ -1549,7 +1556,8 @@
      "label": "BGH VI ZR 405/18 (Open Legal Data)",
      "url": "https://de.openlegaldata.io/case/bgh-2020-07-27-vi-zr-40518"
     }
-   ]
+   ],
+   "fr_trad": "déréférencement par Google"
   },
   {
    "id": 39,
@@ -1597,7 +1605,7 @@
    "cour": "Cle",
    "badge": "Art. 1 I GG",
    "ref": "Art. 1 al. 1 GG : « Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt. »",
-   "fr": "la clé de voûte",
+   "fr": "Schlussstein",
    "doc": "",
    "questions": [
     "Regardez l'image entière.",
@@ -1616,7 +1624,8 @@
      "label": "Art. 2 GG",
      "url": "https://www.gesetze-im-internet.de/gg/art_2.html"
     }
-   ]
+   ],
+   "fr_trad": "la clé de voûte"
   }
  ]
 }
