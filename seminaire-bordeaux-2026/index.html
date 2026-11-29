@@ -381,7 +381,7 @@ function pieceCard(p, withCorr){
     ${(p.liens||[]).length?`<p class="note links">Textes intégraux : ${p.liens.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join(' · ')}</p>`:''}
     <h3>À préparer (5 à 10 minutes)</h3><ol class="q">${p.questions.map(q=>`<li>${md(q)}</li>`).join('')}</ol>
     ${p.choix?`<div class="choix"><h3>Mot-clé à trouver</h3><p>${md(p.choix.enonce)}</p><ol class="opts">${p.choix.options.map((o,i)=>`<li${c && c.bonne && c.bonne.includes('('+'abc'[i]+')')?' class="good"':''}><span>${'abc'[i]}</span>${esc(o)}${KW_FR[o]?` <em class="tr">(${esc(KW_FR[o])})</em>`:''}</li>`).join('')}</ol></div>`:''}
-    ${withCorr ? (c ? `<div class="corr"><b>Éléments de réponse</b><div>${md(c.reponse)}</div><b>Mot-clé de la case</b><div><strong>${esc(c.cle)}</strong>${c.cle_fr?` (${esc(c.cle_fr)})`:''}${c.bonne?` · ${esc(c.bonne)}`:''}</div></div>` : `<p class="note err">Corrigé non chargé (fichier corrige.json absent).</p>`)
+    ${withCorr ? (c ? `<div class="corr">${c.reponse?`<b>Éléments de réponse</b><div>${md(c.reponse)}</div>`:''}<b>Mot-clé de la case</b><div><strong>${esc(c.cle)}</strong>${c.cle_fr?` (${esc(c.cle_fr)})`:''}${c.bonne?` · ${esc(c.bonne)}`:''}</div></div>` : `<p class="note">Mot-clé masqué : déverrouillez le panneau enseignant avec le mot de passe.</p>`)
       : `<p class="howto">Lundi, vous présenterez votre pièce en deux minutes environ, dans l'ordre chronologique des décisions. Choisissez le mot-clé allemand parmi les trois propositions : quand la salle est d'accord, la pièce se pose sur la planche et découvre son morceau de l'image.</p>`}
   </article>`;
 }
@@ -505,7 +505,7 @@ async function initChat(p){
   const turns = []; let ctl = null;
   box.hidden = false;
   box.innerHTML = `<div class="row" style="justify-content:space-between"><h3>Assistant de la pièce</h3><button class="btn" id="chatClear" type="button">Effacer</button></div>
-    <p class="note">Posez vos questions sur votre pièce : contexte, raisonnement du juge, sources à consulter. L'assistant vous guide vers le mot-clé sans vous le donner. Il ne consulte pas Internet : vérifiez toujours les références qu'il propose. ${remote ? 'Vos messages sont transmis à Claude (Anthropic) pour la seule durée de la séance ; n\'y mettez pas de données personnelles.' : 'Il utilise votre propre compte Claude, qui vous demandera votre accord au premier message.'}</p>
+    <p class="note">Posez vos questions sur votre pièce : contexte, raisonnement du juge, sources à consulter. L'assistant vous guide vers le mot-clé sans vous le donner. Il peut chercher sur quelques sites officiels (BVerfG, BGH, dejure.org, gesetze-im-internet.de, HUDOC) ; vérifiez toujours les références qu'il propose. ${remote ? 'Vos messages sont transmis à Claude (Anthropic) pour la seule durée de la séance ; n\'y mettez pas de données personnelles.' : 'Il utilise votre propre compte Claude, qui vous demandera votre accord au premier message.'}</p>
     <div class="msgs" id="msgs" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
     <form class="ask" id="ask"><label for="q2" class="sr">Votre question</label><textarea id="q2" rows="2" placeholder="Votre question sur la pièce ${p.id}"></textarea><div class="row"><button class="btn primary" id="send" type="submit">Envoyer</button><button class="btn" id="stop" type="button" hidden>Arrêter</button></div></form>
