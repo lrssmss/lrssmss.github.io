@@ -397,7 +397,7 @@ function pieceCard(p, withCorr){
     ${p.extrait?`<h3>Le texte</h3><blockquote class="src">${md(p.extrait)}</blockquote>`:''}
     ${(p.liens||[]).length?`<p class="note links">Textes intégraux : ${p.liens.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join(' · ')}</p>`:''}
     <h3>À préparer (5 à 10 minutes)</h3><ol class="q">${p.questions.map(q=>`<li>${md(q)}</li>`).join('')}</ol>
-    ${p.choix?`<div class="choix"><h3>Mot-clé à trouver</h3><p>${md(p.choix.enonce)}</p><ol class="opts">${p.choix.options.map((o,i)=>`<li${c && c.bonne && c.bonne.includes('('+'abc'[i]+')')?' class="good"':''}><span>${'abc'[i]}</span>${esc(o)}${KW_FR[o]?` <em class="tr">(${esc(KW_FR[o])})</em>`:''}</li>`).join('')}</ol></div>`:''}
+    ${p.choix?`<div class="choix"><h3>Mot-clé à trouver</h3><p>${md(p.choix.enonce)}</p><ol class="opts">${p.choix.options.map((o,i)=>`<li${c && c.bonne && c.bonne.includes('('+'abc'[i]+')')?' class="good"':''}><span>${'abc'[i]}</span>${esc(o)}${KW_FR[o]?` <em class="tr">(${withCorr ? esc(KW_FR[o]) : '…'})</em>`:''}</li>`).join('')}</ol></div>`:''}
     ${withCorr ? (c ? `<div class="corr">${c.reponse?`<b>Éléments de réponse</b><div>${md(c.reponse)}</div>`:''}<b>Mot-clé de la case</b><div><strong>${esc(c.cle)}</strong>${c.cle_fr?` (${esc(c.cle_fr)})`:''}${c.bonne?` · ${esc(c.bonne)}`:''}</div></div>` : `<p class="note">Mot-clé masqué : déverrouillez le panneau enseignant avec le mot de passe.</p>`)
       : `<p class="howto">Lundi, vous présenterez votre pièce en deux minutes environ, dans l'ordre chronologique des décisions. Choisissez le mot-clé allemand parmi les trois propositions : quand la salle est d'accord, la pièce se pose sur la planche et découvre son morceau de l'image.</p>`}
   </article>`;
@@ -463,7 +463,7 @@ const ABR = [
  [/\bOGM\b/,'OGM','gentechnisch veränderter Organismus (GVO)','Organisme génétiquement modifié'],
 ];
 function abreviations(p){
-  const txt = [p.badge, p.ref, p.fr, p.fr_trad, p.doc, p.extrait, ...(p.questions||[]), p.choix ? p.choix.enonce + ' ' + p.choix.options.map(o => o + ' ' + (KW_FR[o]||'')).join(' ') : ''].filter(Boolean).join(' \n ');
+  const txt = [p.badge, p.ref, p.fr, p.fr_trad, p.doc, p.extrait, ...(p.questions||[]), p.choix ? p.choix.enonce : ''].filter(Boolean).join(' \n ');
   const used = ABR.filter(a => a[0].test(txt));
   if(!used.length) return '';
   return `<details class="abrx" open><summary>Annexe : abréviations de la fiche (${used.length})</summary>${used.map(a=>`<div class="lx"><b>${esc(a[1])} <small>${esc(a[2])}</small></b><span>${esc(a[3])}</span></div>`).join('')}</details>`;
