@@ -172,7 +172,7 @@
     "Comparez avec l'art. 9 du Code civil (1970) : quel droit a protégé l'image par un texte spécial en premier ?"
    ],
    "choix": {
-    "enonce": "Le § 22 KUG consacre le droit de chacun sur « sa propre ______ ». En allemand :",
+    "enonce": "Quel droit le § 22 KUG reconnaît-il à la personne photographiée ?",
     "options": [
      "sonstiges Recht",
      "Gegendarstellung",
@@ -210,7 +210,7 @@
     "Dans quelle catégorie du § 823 al. 1 BGB le range-t-il, puisqu'il n'est ni la vie, ni le corps, ni la propriété ?"
    ],
    "choix": {
-    "enonce": "Le droit de la personnalité est un « ______ droit » au sens du § 823 al. 1 BGB. En allemand :",
+    "enonce": "À quel titre le BGH fait-il entrer le droit général de la personnalité dans le § 823 al. 1 BGB ?",
     "options": [
      "sonstiges Recht",
      "Grundrechtecharta",
@@ -249,7 +249,7 @@
     "Question de groupe : une personne morale peut-elle invoquer l'art. 2 al. 1 GG ? Lisez l'art. 19 al. 3 GG (les droits fondamentaux s'appliquent aux personnes morales nationales dans la mesure où leur nature le permet)."
    ],
    "choix": {
-    "enonce": "Le BVerfG lit l'art. 2 al. 1 GG comme une « liberté ______ d'agir ». En allemand :",
+    "enonce": "Comment le BVerfG lit-il l'art. 2 al. 1 GG dans l'affaire Elfes ?",
     "options": [
      "informationelle Selbstbestimmung",
      "Selbstdarstellung",
@@ -292,7 +292,7 @@
     "Les droits fondamentaux s'imposent-ils alors directement aux particuliers, ou seulement par l'intermédiaire du juge qui interprète le droit civil ?"
    ],
    "choix": {
-    "enonce": "L'effet des droits fondamentaux entre particuliers (envers les « tiers », Dritte) n'est pas direct mais « ______ ». En allemand :",
+    "enonce": "Comment les droits fondamentaux agissent-ils, selon le BVerfG, dans un litige entre particuliers ?",
     "options": [
      "Gesetzesvorbehalt",
      "mittelbare Drittwirkung",
@@ -327,7 +327,7 @@
     "Question de groupe : la notoriété sociale du demandeur réduit-elle ou augmente-t-elle son préjudice ?"
    ],
    "choix": {
-    "enonce": "Le BGH accorde, par analogie avec l'ancien § 847 BGB, une « indemnité pour douleur », en allemand littéralement « argent de la douleur ». En allemand :",
+    "enonce": "Quelle réparation le BGH accorde-t-il au cavalier, par analogie avec l'ancien § 847 BGB ?",
     "options": [
      "Schmerzensgeld",
      "Geldentschädigung",
@@ -366,7 +366,7 @@
     "Ce fondement est-il un texte du Code civil ou de la Constitution ? Pourquoi est-ce important (voir pièce 11) ?"
    ],
    "choix": {
-    "enonce": "L'indemnité n'est plus une « indemnité pour douleur » mais une « réparation en ______ » autonome, fondée sur les art. 1 et 2 GG. En allemand :",
+    "enonce": "Quelle forme prend désormais la réparation, détachée du § 847 BGB et fondée sur les art. 1 et 2 GG ?",
     "options": [
      "Prävention",
      "Geldentschädigung",
@@ -401,7 +401,7 @@
     "Reconstituez le parcours d'un procès de presse : Landgericht (tribunal régional), Oberlandesgericht (cour d'appel), BGH (révision), BVerfG."
    ],
    "choix": {
-    "enonce": "Le BVerfG ne contrôle que la violation du « droit constitutionnel ______ ». En allemand :",
+    "enonce": "Quelle violation le BVerfG contrôle-t-il seulement lorsqu'il est saisi d'un jugement civil ?",
     "options": [
      "spezifisches Verfassungsrecht",
      "richterliche Rechtsfortbildung",
@@ -440,7 +440,7 @@
     "Le BVerfG décrit un domaine dans lequel chacun reste « seul avec lui-même ». Comment pourriez-vous nommer ce domaine ?"
    ],
    "choix": {
-    "enonce": "Chacun dispose d'un « espace ______ » où l'État ne doit pas pénétrer. En allemand :",
+    "enonce": "Que protège le BVerfG face au questionnaire statistique de l'État ?",
     "options": [
      "Kernbereich privater Lebensgestaltung",
      "Zeitfaktor",
@@ -475,7 +475,7 @@
     "Trois juges sur six donnent raison à l'éditeur : pourquoi le recours est-il pourtant rejeté (§ 15 BVerfGG : en cas d'égalité, la violation ne peut être constatée) ? Question de groupe : que nous apprend une protection qui survit à la personne sur le titulaire du droit ?"
    ],
    "choix": {
-    "enonce": "La dignité survit à la personne : c'est la protection « ______ » de la personnalité. En allemand :",
+    "enonce": "Quelle protection le BVerfG reconnaît-il à l'acteur décédé ?",
     "options": [
      "Unternehmenspersönlichkeitsrecht",
      "postmortaler Persönlichkeitsschutz",
@@ -514,7 +514,7 @@
     "Quelle loi en résulte en Allemagne ? Comparez avec la France (loi pénitentiaire du 24 novembre 2009)."
    ],
    "choix": {
-    "enonce": "Un droit fondamental ne peut être restreint que par une loi ou sur le fondement d'une loi : c'est la « ______ de loi ». En allemand :",
+    "enonce": "Quelle exigence le BVerfG pose-t-il pour restreindre les droits fondamentaux des détenus ?",
     "options": [
      "Klärungsverfahren",
      "Abwägungskriterien",
@@ -553,7 +553,7 @@
     "Le BVerfG valide-t-il la création du BGH ? Qu'en déduisez-vous du rapport entre les deux cours ?"
    ],
    "choix": {
-    "enonce": "Le juge peut combler une lacune par une « ______ prétorienne du droit » (littéralement « formation continue du droit par le juge »). En allemand :",
+    "enonce": "Comment le BVerfG qualifie-t-il l'œuvre du BGH, qui a admis une indemnisation que le BGB ne prévoyait pas ?",
     "options": [
      "richterliche Rechtsfortbildung",
      "mittelbare Drittwirkung",
@@ -592,7 +592,7 @@
     "Que risque le complice si l'émission est diffusée au moment de sa sortie de prison ? Question de groupe : quel objectif de la peine est menacé ?"
    ],
    "choix": {
-    "enonce": "L'émission compromettrait la « ______ » du condamné. En allemand :",
+    "enonce": "Quel intérêt du condamné l'émission compromettrait-elle ?",
     "options": [
      "Anonymisierung",
      "Innenraum",
@@ -627,7 +627,7 @@
     "Le recours est rejeté : pour quelle raison (pensez à la charge de la preuve, qui relève du droit ordinaire) ? Question de groupe : l'élu est-il moins protégé ?"
    ],
    "choix": {
-    "enonce": "Chacun a le droit de décider de sa propre « ______ » face aux autres. En allemand :",
+    "enonce": "Quel aspect de la personnalité est en jeu quand on prête à un homme politique des propos qu'il n'a pas tenus ?",
     "options": [
      "Sphärentheorie",
      "Selbstdarstellung",
@@ -662,7 +662,7 @@
     "Quels principes du RGPD retrouvez-vous déjà en 1983 ?"
    ],
    "choix": {
-    "enonce": "Chacun a le droit de « ______ lui-même » de la communication et de l'usage de ses données : c'est l'« autodétermination ______ ». En allemand :",
+    "enonce": "Quel droit le BVerfG dégage-t-il dans l'arrêt sur le recensement ?",
     "options": [
      "informationelle Selbstbestimmung",
      "IT-Grundrecht",
@@ -697,7 +697,7 @@
     "Le deuxième Sénat se partage 4 contre 4 : quel est le résultat (pensez à la pièce 9) ? Question de groupe : où passe la frontière entre l'intime et l'intérêt de la poursuite pénale ?"
    ],
    "choix": {
-    "enonce": "La protection graduée selon trois cercles s'appelle la « théorie des ______ ». En allemand :",
+    "enonce": "Comment s'appelle la construction qui gradue la protection selon le cercle de la vie privée touché ?",
     "options": [
      "abgestuftes Schutzkonzept",
      "Sphärentheorie",
@@ -732,7 +732,7 @@
     "Comparez avec la France : accouchement sous X, CEDH, Odièvre c. France, 13 février 2003."
    ],
    "choix": {
-    "enonce": "Le droit de la personnalité comprend le droit à la « ______ de ses propres origines ». En allemand :",
+    "enonce": "Quel droit l'enfant majeur invoque-t-il pour pouvoir contester la paternité ?",
     "options": [
      "Kenntnis der eigenen Abstammung",
      "geschlechtliche Identität",
@@ -767,7 +767,7 @@
     "Question de groupe : la personne visée par la presse est-elle une victime ? Comparez avec le refus des dommages-intérêts punitifs en droit français."
    ],
    "choix": {
-    "enonce": "L'indemnité doit dissuader l'éditeur de recommencer : elle a une fonction de « ______ ». En allemand :",
+    "enonce": "Quelle fonction le BGH assigne-t-il à l'indemnité mise à la charge de l'éditeur ?",
     "options": [
      "Gegendarstellung",
      "Schmerzensgeld",
@@ -802,7 +802,7 @@
     "Question de groupe : la vie privée s'arrête-t-elle à la porte du domicile ?"
    ],
    "choix": {
-    "enonce": "La vie privée protège aussi les lieux « ______ » où l'on se retire du public : c'est l'« isolement local ». En allemand :",
+    "enonce": "Quelle notion permet de protéger Caroline dans le jardin du restaurant ?",
     "options": [
      "Innenraum",
      "örtliche Abgeschiedenheit",
@@ -841,7 +841,7 @@
     "Comparez avec le droit de réponse de l'art. 13 de la loi du 29 juillet 1881."
    ],
    "choix": {
-    "enonce": "Le droit de la personne visée de faire publier sa version des faits s'appelle, en français, le « droit de ______ ». En allemand :",
+    "enonce": "Quel droit permet à la personne visée de faire publier sa version des faits ?",
     "options": [
      "Selbstdarstellung",
      "Recht auf Löschung",
@@ -875,7 +875,7 @@
     "Quelles photos posent problème, et pourquoi (art. 6 GG, protection de la famille et des enfants) ?"
    ],
    "choix": {
-    "enonce": "Le BVerfG confirme la catégorie de « personne ______ de l'histoire contemporaine ». En allemand :",
+    "enonce": "Dans quelle catégorie le BVerfG range-t-il Caroline ?",
     "options": [
      "absolute Person der Zeitgeschichte",
      "Debatte von allgemeinem Interesse",
@@ -909,7 +909,7 @@
     "Question de groupe : quelle définition du droit à l'oubli tirez-vous de Lebach I et II ?"
    ],
    "choix": {
-    "enonce": "La série est licite parce qu'elle ne permet pas d'identifier les auteurs : c'est l'« ______ ». En allemand :",
+    "enonce": "Pourquoi la série de 1999 est-elle licite, à la différence du téléfilm de 1973 ?",
     "options": [
      "Resozialisierung",
      "Recht auf Löschung",
@@ -944,7 +944,7 @@
     "Question de groupe : la Cour se contente-t-elle du critère de l'isolement local (pièce 18) ?"
    ],
    "choix": {
-    "enonce": "Une photo n'est justifiée que si elle contribue à un « débat d'______ ______ ». En allemand :",
+    "enonce": "À quelle condition la Cour admet-elle la publication d'une photo ?",
     "options": [
      "absolute Person der Zeitgeschichte",
      "Debatte von allgemeinem Interesse",
@@ -983,7 +983,7 @@
     "Pourquoi cette décision, rendue la même année que von Hannover n° 1, est-elle essentielle pour notre puzzle ?"
    ],
    "choix": {
-    "enonce": "Les juges ont une « obligation de ______ en compte » les arrêts de la CEDH. En allemand :",
+    "enonce": "Quelle obligation le BVerfG impose-t-il aux juges allemands envers les arrêts de la CEDH ?",
     "options": [
      "Berücksichtigungspflicht",
      "Gesetzesvorbehalt",
@@ -1018,7 +1018,7 @@
     "Pourquoi la photo liée à la maladie du prince est-elle admise, et les simples photos de vacances non ?"
    ],
    "choix": {
-    "enonce": "L'examen en paliers successifs forme un « concept de protection ______ ». En allemand :",
+    "enonce": "Comment le BGH appelle-t-il sa méthode d'examen en plusieurs étapes ?",
     "options": [
      "Sphärentheorie",
      "abgestuftes Schutzkonzept",
@@ -1057,7 +1057,7 @@
     "Le BVerfG se contente-t-il de rejeter le recours, ou demande-t-il au législateur de créer une procédure pour que le père puisse savoir, sans forcément contester la paternité ? Comparez avec l'art. 16-11 C. civ. et l'art. 226-28 C. pén."
    ],
    "choix": {
-    "enonce": "Le législateur doit créer une « procédure de ______ » de la filiation. En allemand :",
+    "enonce": "Que doit créer le législateur pour qu'un père puisse vérifier sa paternité sans test secret ?",
     "options": [
      "Klärungsverfahren",
      "Kenntnis der eigenen Abstammung",
@@ -1096,7 +1096,7 @@
     "Question de groupe : en quoi la personne représentée est-elle victime ? Comparez avec Mephisto (pièce 9)."
    ],
    "choix": {
-    "enonce": "La règle de la question 2 est une « formule plus… ______ » (littéralement « d'autant plus… d'autant plus »). En allemand :",
+    "enonce": "Quelle règle relie la gravité de l'atteinte et la ressemblance entre le personnage et la personne réelle ?",
     "options": [
      "Sphärentheorie",
      "Schmähkritik",
@@ -1135,7 +1135,7 @@
     "Question de groupe : la photo d'une personne publique dans la rue est-elle désormais illicite ? Les trois juges (BGH, BVerfG, CEDH) s'éloignent-ils ou se rapprochent-ils ?"
    ],
    "choix": {
-    "enonce": "Les trois juridictions finissent par « ______ » vers la même solution. En allemand :",
+    "enonce": "Quel phénomène l'arrêt de 2008 montre-t-il entre le BVerfG, le BGH et la CEDH ?",
     "options": [
      "Berücksichtigungspflicht",
      "Konvergenz",
@@ -1169,7 +1169,7 @@
     "Résumez l'opinion dissidente du juge Hassemer. Comparez avec la France (l'inceste entre majeurs consentants n'est pas incriminé en tant que tel)."
    ],
    "choix": {
-    "enonce": "Le noyau intangible de la vie privée s'appelle le « ______ de la conduite de la vie privée ». En allemand :",
+    "enonce": "Quelle zone de la vie privée aucune loi ne peut-elle atteindre ?",
     "options": [
      "Innenraum",
      "örtliche Abgeschiedenheit",
@@ -1208,7 +1208,7 @@
     "Quelles conditions le BVerfG pose-t-il à l'infiltration ?"
    ],
    "choix": {
-    "enonce": "Le BVerfG crée le « droit fondamental à la confidentialité et à l'intégrité des systèmes ______ », surnommé en allemand le droit fondamental « IT ». En allemand :",
+    "enonce": "Quel droit fondamental le BVerfG crée-t-il face à la perquisition en ligne ?",
     "options": [
      "IT-Grundrecht",
      "Fernmeldegeheimnis",
@@ -1243,7 +1243,7 @@
     "Question de groupe : comparez avec la vidéoprotection et la lecture des plaques (LAPI) en France."
    ],
    "choix": {
-    "enonce": "Depuis 2018, il y a « ______ même sans concordance ». En allemand :",
+    "enonce": "Que constitue, depuis 2018, la lecture d'une plaque qui ne correspond à aucun fichier ?",
     "options": [
      "Gesetzesvorbehalt",
      "Prävention",
@@ -1282,7 +1282,7 @@
     "Que décident le BGH puis le BVerfG ? Question de groupe : la personne morale a-t-elle une « vie privée » ou seulement une réputation ?"
    ],
    "choix": {
-    "enonce": "L'entreprise a un « droit de la personnalité de l'______ », plus limité que celui des personnes humaines. En allemand :",
+    "enonce": "Quel droit le BGH reconnaît-il à l'entreprise laitière ?",
     "options": [
      "postmortaler Persönlichkeitsschutz",
      "Unternehmenspersönlichkeitsrecht",
@@ -1317,7 +1317,7 @@
     "Pourquoi le BVerfG peut-il contrôler une loi qui transpose une directive ? Prolongement : CJUE, Digital Rights Ireland (8 avril 2014)."
    ],
    "choix": {
-    "enonce": "Le droit en cause est le « secret des ______ ». En allemand :",
+    "enonce": "Quel droit fondamental est en cause dans la conservation des données de connexion ?",
     "options": [
      "Fernmeldegeheimnis",
      "IT-Grundrecht",
@@ -1356,7 +1356,7 @@
     "Que signifie ce résultat pour le rapport entre Strasbourg et Karlsruhe ? Même jour : Axel Springer c. Allemagne (liberté d'expression)."
    ],
    "choix": {
-    "enonce": "La Cour fixe une liste de « ______ de pesée ». En allemand :",
+    "enonce": "Que fixe la Grande Chambre pour guider les juges nationaux ?",
     "options": [
      "abgestuftes Schutzkonzept",
      "Abwägungskriterien",
@@ -1399,7 +1399,7 @@
     "Si le juge utilisait ces enregistrements pour juger le licenciement, ne commettrait-il pas lui-même une nouvelle atteinte ? Que doit-il faire des données ? Comparez avec Cass. ass. plén., 22 décembre 2023 (preuve déloyale)."
    ],
    "choix": {
-    "enonce": "Les données obtenues sont frappées d'une « interdiction d'______ » en justice. En allemand :",
+    "enonce": "Quelle sanction frappe les données obtenues grâce au keylogger ?",
     "options": [
      "Verwertungsverbot",
      "Gesetzesvorbehalt",
@@ -1434,7 +1434,7 @@
     "Quelle réponse le législateur a-t-il donnée en 2018 ? Comparez avec Cass. 1re civ., 4 mai 2017, n° 16-17.189, et CEDH, Y c. France, 31 janvier 2023, n° 76888/17."
    ],
    "choix": {
-    "enonce": "Le droit de la personnalité protège l'« identité de ______ ». En allemand :",
+    "enonce": "Quel aspect de la personnalité le BVerfG protège-t-il en exigeant une troisième option ?",
     "options": [
      "Selbstdarstellung",
      "Kenntnis der eigenen Abstammung",
@@ -1469,7 +1469,7 @@
     "Le BVerfG exige-t-il la suppression des articles, ou une solution intermédiaire (déréférencement des recherches nominatives) ?"
    ],
    "choix": {
-    "enonce": "Le droit à l'oubli intègre dans la pesée le « ______ temps ». En allemand :",
+    "enonce": "Quel élément nouveau le BVerfG intègre-t-il dans la pesée du droit à l'oubli ?",
     "options": [
      "Konvergenz",
      "Zeitfaktor",
@@ -1504,7 +1504,7 @@
     "Quel est le résultat ? Qu'a de nouveau le fait que le BVerfG applique lui-même ce texte ? Question de groupe : la gérante peut-elle invoquer une vie privée professionnelle ?"
    ],
    "choix": {
-    "enonce": "Le BVerfG applique pour la première fois la « ______ des droits fondamentaux de l'Union européenne ». En allemand :",
+    "enonce": "Quel texte le BVerfG applique-t-il pour la première fois dans « Recht auf Vergessen II » ?",
     "options": [
      "spezifisches Verfassungsrecht",
      "sonstiges Recht",
@@ -1539,7 +1539,7 @@
     "Retracez le parcours : LG, OLG Francfort, BGH. Le BGH suit-il la méthode fixée par le BVerfG quelques mois plus tôt ?"
    ],
    "choix": {
-    "enonce": "L'art. 17 RGPD consacre le « droit à l'______ » des données. En allemand :",
+    "enonce": "Quel droit l'art. 17 RGPD consacre-t-il ?",
     "options": [
      "Recht auf Löschung",
      "Anonymisierung",
@@ -1578,7 +1578,7 @@
     "Les élus doivent-ils tout tolérer ? Question de groupe : comparez avec la protection des élus en droit français."
    ],
    "choix": {
-    "enonce": "L'attaque purement gratuite contre la personne, sans lien avec un débat, s'appelle la « critique ______ ». En allemand :",
+    "enonce": "Comment qualifie-t-on l'attaque purement gratuite contre la personne, sans lien avec un débat ?",
     "options": [
      "Gegendarstellung",
      "Selbstdarstellung",
