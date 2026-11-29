@@ -267,6 +267,12 @@ const ICONS = {
  '2018': '<path d="M15 22v-6a9 9 0 0 1 18 0v6"/><path d="M12 22h24v18H12z"/><circle cx="24" cy="30" r="2.6"/><path d="M24 32.6v4"/><g stroke-width="1.6"><circle cx="5" cy="24" r=".8"/><circle cx="43" cy="24" r=".8"/><circle cx="8" cy="12" r=".8"/><circle cx="40" cy="12" r=".8"/><circle cx="8" cy="36" r=".8"/><circle cx="40" cy="36" r=".8"/></g>',
  '2020': '<path d="M15 5h18v38H15z"/><path d="M21 9h6"/><circle cx="24" cy="24" r="6"/><path d="M24 15v3M24 30v3M15 24h3M30 24h3M18 18l2 2M30 30l-2-2M30 18l-2 2M18 30l2-2" stroke-width="2"/>',
 };
+// Avant 1945, sur l'amorce de la spirale : [position, année, terme allemand, traduction, décalage x, décalage y, ancrage].
+const AVANT = [
+ [-0.50,'1900','BGB','code civil, sans droit général de la personnalité',[1420,668]],
+ [-0.38,'1907','KUG : Recht am eigenen Bild','loi sur l\'image : droit à l\'image'],
+ [-0.27,'1919','Weimarer Verfassung','Constitution de Weimar'],
+ [-0.10,'1933-1945','NS-Diktatur : Bruch','dictature nazie : la rupture']];
 const ERAS = [['Occupation','#8a8f9c'],['Bonner Republik','#d9a84a'],['Berliner Republik','#e2795a']];
 const SC = {bverfg:'#e0605a', bgh:'#c27ab3', europe:'#7ba2ec', loi:'#d6a54a', travail:'#7fb59f', key:'#e9c25e'};
 const SCOL = {BVerfG:SC.bverfg, BGH:SC.bgh, Europe:SC.europe, Travail:SC.travail, Loi:SC.loi, Cle:SC.key};
@@ -302,6 +308,17 @@ function scene(cx, cy){
   // amorce : la spirale naît des sphères et se prolonge au-delà de 2020
   { const lead = []; for(let k=0;k<=120;k++){ const t = -0.55 + .55*k/120, a = A0 + t*TURNS*2*Math.PI, r = R0 + (R1-R0)*t*.55; lead.push((SX + Math.cos(a)*r*KX*(1+t*.9)).toFixed(1)+','+(cy + Math.sin(a)*r*KY*(1+t*.9)).toFixed(1)); }
     s += `<path d="M${lead.join(' L')}" fill="none" stroke="#e9e2cf" stroke-opacity=".35" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`;
+    // avant 1945 : le droit de la personnalité avant la Loi fondamentale, puis la rupture
+    const LP = t => { const a = A0 + t*TURNS*2*Math.PI, r = R0 + (R1-R0)*t*.55; return [SX + Math.cos(a)*r*KX*(1+t*.9), cy + Math.sin(a)*r*KY*(1+t*.9)]; };
+    { const rup = []; for(let k=0;k<=30;k++) rup.push(LP(-0.17 + .15*k/30).map(v=>v.toFixed(1)).join(','));
+      s += `<path d="M${rup.join(' L')}" fill="none" stroke="#b0413e" stroke-opacity=".85" stroke-width="7" stroke-dasharray="11 7"/>`; }
+    AVANT.forEach(([t,y,de,fr,pos])=>{ const [px,py] = LP(t), vx = px-cx, vy = py-cy, rr = Math.hypot(vx,vy);
+      // au cœur des sphères, l'étiquette est repoussée entre les cercles privé et social, reliée par un trait fin
+      const far = rr < 290, lx = pos ? pos[0] : far ? cx + vx/rr*300*1.3 : px, ly = pos ? pos[1] : far ? cy + vy/rr*300 : py - 34;
+      if(y.length<=4) s += `<g style="opacity:var(--med-op,1)"><circle cx="${px}" cy="${py}" r="9" fill="#0a1424" stroke="#e9e2cf" stroke-width="3"/></g>`;
+      if(far) s += `<path d="M${px+vx/rr*12},${py+vy/rr*12} L${pos ? lx-150 : lx-vx/rr*30},${pos ? ly+30 : ly-vy/rr*30}" stroke="#e9e2cf" stroke-opacity=".45" stroke-width="1.5" style="opacity:var(--lab-op,1)"/>`;
+      const y0 = pos ? ly : far && vy > 0 ? ly : ly - (far ? 24 : 0);
+      s += `<g style="opacity:var(--lab-op,1)" text-anchor="middle"><text class="sc-year" x="${lx}" y="${y0}" font-size="26">${y}</text><text class="sc-lab" x="${lx}" y="${y0+21}" font-size="18">${esc(de)}</text><text class="sc-lab" x="${lx}" y="${y0+40}" font-size="14" font-style="italic" fill-opacity=".8">(${esc(fr)})</text></g>`; });
     const [ex,ey,ea] = PTS[PTS.length-1], tx = -Math.sin(ea)*KX, ty = Math.cos(ea)*KY, tn = Math.hypot(tx,ty), ux = tx/tn, uy = ty/tn;
     s += `<path d="M${ex+ux*14},${ey+uy*14} L${ex+ux*70},${ey+uy*70}" stroke="#e2795a" stroke-opacity=".5" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><path d="M${ex+ux*86},${ey+uy*86} l${-ux*18-uy*11},${-uy*18+ux*11} M${ex+ux*86},${ey+uy*86} l${-ux*18+uy*11},${-uy*18-ux*11}" stroke="#e2795a" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>`; }
   // segments colorés par époque
@@ -325,7 +342,7 @@ function scene(cx, cy){
 }
 function boardSVG(opts={}){
   const W = COLS*T, H = ROWS*T, kp = DATA.pieces.find(x=>x.id===KEYID) || {r:2,c:4}, cx = kp.c*T+T/2, cy = kp.r*T+T/2, M = 52;
-  let s = `<svg id="board" viewBox="${-M} -12 ${W+M+12} ${H+24}" role="img" aria-label="Planche du puzzle : une frise circulaire de l'histoire allemande depuis 1945 entoure les sphères sociale, privée et intime, autour de la dignité humaine.">`;
+  let s = `<svg id="board" viewBox="${-M} -12 ${W+M+12} ${H+24}" role="img" aria-label="Planche du puzzle : une spirale de l'histoire allemande, du BGB (1900) à 2020, entoure les sphères sociale, privée et intime, autour de la dignité humaine.">`;
   s += `<defs>${scene(cx,cy)}`;
   for(const p of DATA.pieces) s += `<clipPath id="cp${p.id}"><path d="${piecePath(p.r,p.c)}"/></clipPath>`;
   s += `<filter id="lift" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".35"/></filter></defs>`;
@@ -505,7 +522,7 @@ async function initChat(p){
   const turns = []; let ctl = null;
   box.hidden = false;
   box.innerHTML = `<div class="row" style="justify-content:space-between"><h3>Assistant de la pièce</h3><button class="btn" id="chatClear" type="button">Effacer</button></div>
-    <p class="note">Posez vos questions sur votre pièce : contexte, raisonnement du juge, sources à consulter. L'assistant vous guide vers le mot-clé sans vous le donner. Il peut chercher sur quelques sites officiels (BVerfG, BGH, dejure.org, gesetze-im-internet.de, HUDOC) ; vérifiez toujours les références qu'il propose. ${remote ? 'Vos messages sont transmis à Claude (Anthropic) pour la seule durée de la séance ; n\'y mettez pas de données personnelles.' : 'Il utilise votre propre compte Claude, qui vous demandera votre accord au premier message.'}</p>
+    <p class="note">Posez vos questions sur votre pièce : contexte, raisonnement du juge, sources à consulter. L'assistant vous guide vers le mot-clé sans vous le donner. ${remote ? "Il peut chercher sur quelques sites officiels (BVerfG, BGH, dejure.org, gesetze-im-internet.de, HUDOC) ; vérifiez toujours les références qu'il propose." : "Il ne consulte pas Internet : vérifiez toujours les références qu'il propose."} ${remote ? 'Vos messages sont transmis à Claude (Anthropic) pour la seule durée de la séance ; n\'y mettez pas de données personnelles.' : 'Il utilise votre propre compte Claude, qui vous demandera votre accord au premier message.'}</p>
     <div class="msgs" id="msgs" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
     <form class="ask" id="ask"><label for="q2" class="sr">Votre question</label><textarea id="q2" rows="2" placeholder="Votre question sur la pièce ${p.id}"></textarea><div class="row"><button class="btn primary" id="send" type="submit">Envoyer</button><button class="btn" id="stop" type="button" hidden>Arrêter</button></div></form>
