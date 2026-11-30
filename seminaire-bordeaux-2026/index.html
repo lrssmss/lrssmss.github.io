@@ -111,6 +111,7 @@ input[type=search]{font:inherit;padding:8px 10px;border:1px solid var(--line);bo
 .piece .fr{font-style:italic;color:var(--muted);margin-top:-8px}
 .doc{border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:0}
 ol.q{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+ol.q .rep{font-style:italic;font-size:.92em;color:var(--key);margin-top:3px}
 .howto{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
 .corr{background:var(--bg);border:1px solid var(--key);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 .corr b{font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;font-size:14px;color:var(--key)}
@@ -388,6 +389,9 @@ function legend(){ return `<div class="legend">${Object.keys(COLOR).map(k=>`<spa
 function pieceCard(p, withCorr){
   const col = `var(${COLOR[p.cour]})`;
   const c = withCorr && CORR ? CORR[p.id] : null;
+  // Réponse synthétique sous chaque question (pupitre seulement) : « 1. … \n2. … » découpé par numéro ; le surplus va sous la dernière question.
+  const ans = [];
+  if(c && c.reponse){ const parts = c.reponse.split(/\n(?=\d+\.\s)/).map(x=>x.replace(/^\d+\.\s*/,'').trim()); const n = p.questions.length; parts.forEach((x,i)=>{ const k = Math.min(i, n-1); ans[k] = ans[k] ? ans[k] + '\n' + x : x; }); }
   return `<article class="piece">
     <div class="meta"><span class="chip" style="background:${col}">${esc(LABEL[p.cour])}</span><span class="chip ghost">Pièce ${p.id} · séance ${p.seance} · ${p.seance===1?'Construire':'Dialoguer'}</span><span class="ref">${esc(p.ref)}</span></div>
     <div><div class="de">${esc(p.fr)}${p.fr_trad?` <span class="trad">(${esc(p.fr_trad)})</span>`:''}</div></div>
@@ -396,9 +400,9 @@ function pieceCard(p, withCorr){
     ${p.doc?`<h3>Les faits</h3><p class="doc">${md(p.doc)}</p>`:''}
     ${p.extrait?`<h3>Le texte</h3><blockquote class="src">${md(p.extrait)}</blockquote>`:''}
     ${(p.liens||[]).length?`<p class="note links">Textes intégraux : ${p.liens.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join(' · ')}</p>`:''}
-    <h3>À préparer (5 à 10 minutes)</h3><ol class="q">${p.questions.map(q=>`<li>${md(q)}</li>`).join('')}</ol>
+    <h3>À préparer (5 à 10 minutes)</h3><ol class="q">${p.questions.map((q,i)=>`<li>${md(q)}${ans[i]?`<div class="rep">${md(ans[i])}</div>`:''}</li>`).join('')}</ol>
     ${p.choix?`<div class="choix"><h3>Mot-clé à trouver</h3><p>${md(p.choix.enonce)}</p><ol class="opts">${p.choix.options.map((o,i)=>`<li${c && c.bonne && c.bonne.includes('('+'abc'[i]+')')?' class="good"':''}><span>${'abc'[i]}</span>${esc(o)}${KW_FR[o]?` <em class="tr">(${esc(KW_FR[o])})</em>`:''}</li>`).join('')}</ol></div>`:''}
-    ${withCorr ? (c ? `<div class="corr">${c.reponse?`<b>Éléments de réponse</b><div>${md(c.reponse)}</div>`:''}<b>Mot-clé de la case</b><div><strong>${esc(c.cle)}</strong>${c.cle_fr?` (${esc(c.cle_fr)})`:''}${c.bonne?` · ${esc(c.bonne)}`:''}</div></div>` : `<p class="note">Mot-clé masqué : déverrouillez le panneau enseignant avec le mot de passe.</p>`)
+    ${withCorr ? (c ? `<div class="corr">${c.reponse?'':`<p class="note">Réponses aux questions non chargées : cliquez « Verrouiller » puis déverrouillez à nouveau.</p>`}<b>Mot-clé de la case</b><div><strong>${esc(c.cle)}</strong>${c.cle_fr?` (${esc(c.cle_fr)})`:''}${c.bonne?` · ${esc(c.bonne)}`:''}</div></div>` : `<p class="note">Mot-clé masqué : déverrouillez le panneau enseignant avec le mot de passe.</p>`)
       : `<p class="howto">Lundi, vous présenterez votre pièce en deux minutes environ, dans l'ordre chronologique des décisions. Choisissez le mot-clé allemand parmi les trois propositions : quand la salle est d'accord, la pièce se pose sur la planche et découvre son morceau de l'image.</p>`}
   </article>`;
 }
