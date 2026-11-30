@@ -96,6 +96,7 @@ input[type=search]{font:inherit;padding:8px 10px;border:1px solid var(--line);bo
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .choix{border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .choix p{margin:0}
+em.tr{font-size:.85em;color:var(--muted);font-style:italic}
 .opts .tr{font-size:.85em;color:var(--muted);font-style:italic}
 .opts{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .opts li{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:4px;padding:6px 10px;font-family:var(--display);font-size:18px;font-weight:600}
@@ -236,7 +237,7 @@ const isRev = id => state.revealed.includes(id);
 const isAbs = id => state.absent.includes(id);
 const year = ref => (ref.match(/\b(19|20)\d{2}\b/)||[''])[0];
 function badge(p){ let b = p.ref.split(',')[0].replace(' (Kammer)','').split(' ;')[0]; if(!/\d/.test(b) && year(p.ref)) b += ' ' + year(p.ref); return b; }
-const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br>');
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<em class="tr">$2</em>').replace(/\n/g,'<br>');
 const first = n => n ? n.split(' ')[0] : 'Enseignant';
 const lastName = n => n ? n.split(' ').slice(1).join(' ') : '';
 const byOrder = (a,b) => a.seance-b.seance || a.ordre-b.ordre;
