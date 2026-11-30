@@ -616,7 +616,7 @@ async function viewProf(){
   $('#all').onclick = ()=>{ confirmAll='all'; viewProf(); };
   $('#reset').onclick = ()=>{ confirmAll='reset'; viewProf(); };
   if($('#yes')){ $('#yes').onclick = ()=>{ if(confirmAll==='all') state.revealed = DATA.pieces.map(x=>x.id); else { state = {revealed:[],absent:[]}; current=null; } confirmAll=false; save(); viewProf(); }; $('#no').onclick = ()=>{ confirmAll=false; viewProf(); }; }
-  if($('#rev')) $('#rev').onclick = ()=>{ const id = current; if(isRev(id)) state.revealed = state.revealed.filter(x=>x!==id); else state.revealed.push(id); save(); viewProf(); };
+  if($('#rev')) $('#rev').onclick = ()=>{ const id = current; if(isRev(id)) state.revealed = state.revealed.filter(x=>x!==id); else { state.revealed.push(id); const i = ord.findIndex(x=>x.id===id), nx = ord.slice(i+1).find(x=>!isRev(x.id)) || ord.find(x=>!isRev(x.id)); if(nx) current = nx.id; } save(); viewProf(); };
   if($('#abs')) $('#abs').onclick = ()=>{ const id = current; if(isAbs(id)) state.absent = state.absent.filter(x=>x!==id); else state.absent.push(id); save(); viewProf(); };
 }
 function reading(){
