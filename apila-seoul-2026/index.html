@@ -31,6 +31,7 @@ label{display:block;font-family:var(--ui);font-size:15px;font-weight:600;margin:
 .hint{font-family:var(--ui);font-weight:400;color:var(--muted);font-size:14px}
 textarea,input[type=text],select{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 textarea{min-height:92px;resize:vertical}
+details.help{margin:8px 0;padding:8px 12px;border:1px solid var(--line);border-radius:6px;font-size:15px}details.help summary{cursor:pointer;color:var(--accent);font-weight:600}details.help p{margin:8px 0}
 textarea:focus,input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .opts{display:grid;gap:6px;margin:6px 0}
 .opt{display:flex;gap:10px;align-items:flex-start;font-family:var(--ui);font-size:16px;font-weight:400;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
@@ -92,12 +93,19 @@ footer{margin-top:40px;font-family:var(--ui);font-size:13px;color:var(--muted)}
     </div>
 
     <h2>Your answers</h2>
-    <p>For each case, answer for the law you chose, in one or two lines each. There is no answer expected to be the same across systems, and no list of categories: use your own terms.</p>
+    <p>For each case, answer for the law you chose, in one or two lines each. There is no answer expected to be the same across systems: use your own terms.</p>
     <ul class="small" style="list-style:none;padding-left:0">
       <li><strong>(a) Domestic classification.</strong> In a purely domestic case, how would your law classify this claim, and on what basis?</li>
       <li><strong>(b) Conflicts category.</strong> In this case, which conflicts category (which choice-of-law rule) would a court of your jurisdiction use to find the applicable law, and why?</li>
       <li><strong>(c) Optional.</strong> Would it matter that the foreign law classifies the claim differently?</li>
     </ul>
+    <details class="help" id="helpAB"><summary>Examples of categories for (a) and (b) (optional)</summary>
+      <p>Please use the terms of your own law. For orientation only, categories may be, for example: contract; tort or delict; unjust enrichment; property; gifts; succession (including forced shares or family provision); matrimonial property or the effects of marriage; procedure or substance; and so on. None of these is expected for any particular case; several or none may fit.</p>
+      <p>For (b), the conflicts category is the one your choice-of-law rules use, such as contractual obligations, non-contractual obligations, succession, matrimonial property regimes or procedure. It need not be the same as your answer to (a).</p>
+    </details>
+    <details class="help" id="helpC"><summary>What (c) asks (optional)</summary>
+      <p>When two laws are involved, a court may classify the claim using the concepts of its own law, those of the foreign law that may apply, or categories proper to the conflicts rule itself, among other approaches. (c) asks whether, in your system, the way the foreign law classifies the claim would change the court's answer, and why.</p>
+    </details>
 
     <div class="card case"><h3>Case 1</h3>
       <p>A lends money to B. Repayment falls due. A does nothing for seven years and then sues B. B answers that the claim is time-barred. The law of the forum and the law governing the loan provide different periods.</p>
@@ -180,6 +188,7 @@ let session = store.get('session'); // {id, law, models}
 function lawValue(){ return $('law').value==='other' ? ('Other: '+$('lawOther').value.trim()) : $('law').value; }
 $('law').addEventListener('change',()=>$('lawOther').classList.toggle('hidden',$('law').value!=='other'));
 $('partner').addEventListener('change',()=>$('contact').classList.toggle('hidden',!$('partner').checked));
+const HELP={ab:false,c:false}; $('helpAB').addEventListener('toggle',e=>{ if(e.target.open) HELP.ab=true; }); $('helpC').addEventListener('toggle',e=>{ if(e.target.open) HELP.c=true; });
 ['c1a','c1b','c1c','c2a','c2b','c2c','c3a','c3b','c3c'].forEach(id=>{ const v=store.get('draft:'+id); if(v) $(id).value=v; $(id).addEventListener('input',()=>store.set('draft:'+id,$(id).value)); });
 
 function show(step){
@@ -213,7 +222,7 @@ $('send1').addEventListener('click', async ()=>{
   if(!Object.values(answers).some(v=>v)){ $('err1').textContent='Please answer at least one case.'; return; }
   $('send1').disabled=true;
   try{
-    const res = await post('/s1',{law, years:$('years').value, role:$('role').value, answers, ua_lang:navigator.language||''});
+    const res = await post('/s1',{law, years:$('years').value, role:$('role').value, answers, ua_lang:navigator.language||'', help:{ab:HELP.ab,c:HELP.c}});
     session={id:res.id, law, models:res.models||[]};
     store.set('session',session); store.set('pending1',null);
     renderModels(); show('step2');
