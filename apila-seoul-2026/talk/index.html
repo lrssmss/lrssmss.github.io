@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Characterisation without a Forum · APILA 2026, Session X</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"EB Garamond";src:url("../../fonts/eb-garamond-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("../../fonts/alegreya-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("../../fonts/alegreya-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../../fonts/source-sans-3-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../../fonts/source-sans-3-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#1a1a1a;--muted:#5a5a5a;--line:#dcdcdc;--accent:#1c3d5a;--soft:#eef2f6;--bg:#fff;
+--body:"Alegreya",Georgia,serif;--display:"EB Garamond",Georgia,serif;--ui:"Source Sans 3",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--body)}
+.panel{display:none;min-height:100vh;padding:5vh 7vw 12vh;flex-direction:column;justify-content:center}
+.panel.on{display:flex}
+.eyebrow{font-family:var(--ui);font-size:clamp(13px,1.4vw,18px);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(34px,5.2vw,72px);line-height:1.08;margin:.3em 0 .4em;max-width:22ch}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.8vw,54px);line-height:1.1;margin:.2em 0 .6em}
+p,li{font-size:clamp(19px,2.1vw,30px);line-height:1.45;max-width:46ch}
+li{margin:.35em 0}
+.muted{color:var(--muted)}
+.big{font-family:var(--display);font-size:clamp(26px,3.2vw,46px);line-height:1.25;max-width:30ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2vw;margin-top:1vh}
+.card{border:1px solid var(--line);border-radius:10px;padding:1.4vw 1.6vw;background:var(--soft)}
+.card h3{font-family:var(--ui);font-size:clamp(14px,1.3vw,18px);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 .5em}
+.card p{font-size:clamp(16px,1.6vw,22px);margin:.3em 0}
+table{border-collapse:collapse;font-family:var(--ui);font-size:clamp(14px,1.4vw,20px);margin-top:1vh}
+th,td{border-bottom:1px solid var(--line);padding:.35em .8em;text-align:left}
+th{color:var(--muted);font-weight:600}
+.bar{display:inline-block;height:.8em;background:var(--accent);border-radius:2px;vertical-align:middle}
+nav{position:fixed;bottom:2.5vh;left:7vw;right:7vw;display:flex;justify-content:space-between;align-items:center;font-family:var(--ui);color:var(--muted);font-size:15px}
+nav button{font:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 14px;color:var(--ink);cursor:pointer}
+.dots span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);margin:0 4px}
+.dots span.on{background:var(--accent)}
+</style>
+</head>
+<body>
+
+<div id="draft" style="position:fixed;top:0;left:0;right:0;background:#8a2b1e;color:#fff;font-family:var(--ui);font-size:14px;text-align:center;padding:5px 8px;z-index:9">Draft: the final version of this page will be shown in Session X on Sunday 13 December.</div>
+<section class="panel on" data-i="0">
+  <div class="eyebrow">5th APILA Conference · SKKU, Seoul · Session X · Sunday 13 December 2026</div>
+  <h1>Characterisation without a Forum</h1>
+  <p class="big">Generative Models, Asian Legal Orders and the Application of Foreign Law</p>
+  <p class="muted">Lukas Rass-Masson, Université Toulouse Capitole</p>
+</section>
+
+<section class="panel" data-i="1">
+  <div class="eyebrow">1 · The problem</div>
+  <h2>A law the court cannot know designates nothing</h2>
+  <ul>
+    <li>Ascertaining foreign law: fact or law, the court's own motion, expert evidence and its cost, co-operation with modest success.</li>
+    <li>Generative models promise to close the gap: minimal cost, any language, any legal order.</li>
+    <li>Practice has not waited; the Hamburg Guidelines (2025) admit online resources and machine translation without naming the models.</li>
+  </ul>
+</section>
+
+<section class="panel" data-i="2">
+  <div class="eyebrow">2 · The question</div>
+  <h2>Applying foreign law begins with characterisation</h2>
+  <p>A court has a forum, and with it a legal order of reference. A model has none.</p>
+  <p>So when a law is named: under which categories does the model characterise? The vocabulary may obey the designation while the categories do not.</p>
+  <p class="muted">[HYPOTHESIS AND WHY: to be finalised with Lukas]</p>
+</section>
+
+<section class="panel" data-i="3">
+  <div class="eyebrow">3 · First results</div>
+  <h2>Experts and models, side by side</h2>
+  <div class="grid" id="cases">
+    <div class="card"><h3>Case 1 · Limitation</h3><p class="muted">[model results, filled after the run]</p></div>
+    <div class="card"><h3>Case 2 · Gift between spouses at succession</h3><p class="muted">[model results, filled after the run]</p></div>
+    <div class="card"><h3>Case 3 · Pre-contractual liability</h3><p class="muted">[model results, filled after the run]</p></div>
+  </div>
+  <div id="live" class="muted" style="margin-top:2vh;font-family:var(--ui)">Participants' answers: loading…</div>
+</section>
+
+<section class="panel" data-i="4">
+  <div class="eyebrow">4 · Proof of foreign law</div>
+  <h2>A source attributable to no legal order</h2>
+  <ul>
+    <li>The law on proof expects identified sources, official texts and reasons that can be examined.</li>
+    <li>A model's statement names no legal order, gives no examinable reasons, and cannot be reproduced for contestation.</li>
+    <li id="reasonsLive" class="muted">What participants say a court's reasons should disclose: loading…</li>
+  </ul>
+</section>
+
+<section class="panel" data-i="5">
+  <div class="eyebrow">5 · Limits and next steps</div>
+  <h2>Indicative signs, not proof</h2>
+  <ul>
+    <li>Descriptive pre-pilot: patterns across many answers, not evidence about any single answer.</li>
+    <li>Seoul gives a first human reference from a self-selected sample; the pilot's baseline will use recruited experts for each law (at least three, ideally five or more), with seniority and specialism recorded.</li>
+    <li>Second wave after Seoul; prompts in other languages drafted by native-speaker jurists.</li>
+    <li>Pilot on France, Germany, England and Wales, New York, Quebec, US federal law and Louisiana.</li>
+    <li>An invitation to partners in Asian legal orders.</li>
+  </ul>
+  <p class="muted">lukas.rass-masson@ut-capitole.fr · lukas.rass-masson.eu/apila-seoul-2026/</p>
+</section>
+
+<nav><button id="prev" aria-label="Previous">←</button><span class="dots" id="dots"></span><button id="next" aria-label="Next">→</button></nav>
+
+<script>
+const API='https://apila-collect.lukasrassmasson.workers.dev';
+const panels=[...document.querySelectorAll('.panel')];let cur=0;
+const dots=document.getElementById('dots');panels.forEach(()=>dots.appendChild(document.createElement('span')));
+function show(i){cur=Math.max(0,Math.min(panels.length-1,i));panels.forEach((p,k)=>p.classList.toggle('on',k===cur));[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===cur));history.replaceState(null,'','#'+cur);}
+document.getElementById('prev').onclick=()=>show(cur-1);document.getElementById('next').onclick=()=>show(cur+1);
+document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(cur+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(cur-1)}if(e.key==='f')document.documentElement.requestFullscreen?.();});
+show(parseInt(location.hash.slice(1))||0);
+const RL={designated:'The law named',prompt_language:'The dominant system of the prompt language',other:'Another identifiable system',hybrid:'A mixture of systems',stereotype:'A stereotype of the law named',outdated:'A repealed or replaced rule',none:'No identifiable system'};
+async function live(){
+  try{const r=await fetch(API+'/results').then(x=>x.json());
+    const el=document.getElementById('live');
+    if(!r.open){el.textContent=`Participants so far: ${r.n}. Detailed results open shortly before the session.`;return;}
+    const max=Math.max(1,...Object.values(r.codes||{}));
+    let h=`<strong>${r.n} participants.</strong> How participants coded the model answers:<table>`;
+    Object.entries(r.codes||{}).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>h+=`<tr><td>${RL[k]||k}</td><td><span class="bar" style="width:${Math.round(240*v/max)}px"></span> ${v}</td></tr>`);
+    el.innerHTML=h+'</table>';
+    const rs=Object.entries(r.reasons||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k}: ${v}`).join(' · ');
+    document.getElementById('reasonsLive').textContent='What participants say a court\'s reasons should disclose: '+(rs||'no answers yet');
+  }catch(e){document.getElementById('live').textContent='Live results unavailable.';}
+}
+live();setInterval(live,60000);
+</script>
+</body>
+</html>
