@@ -58,7 +58,7 @@ footer{margin-top:40px;font-family:var(--ui);font-size:13px;color:var(--muted)}
 <main class="wrap">
   <div class="eyebrow">5th APILA Conference · SKKU, Seoul · 12–13 December 2026</div>
   <h1>Three short problems on characterisation</h1>
-  <p class="muted">Lukas Rass-Masson, Université Toulouse Capitole · Session X, Sunday 13 December, 15.10</p>
+  <p class="muted">Lukas Rass-Masson, Université Toulouse Capitole · Session X, Sunday 13 December, 14.30</p>
   <div class="steps" aria-hidden="true"><span id="st1" class="on">1 · Your answers</span><span id="st2">2 · Coding</span><span id="st3">3 · Done</span></div>
 
   <!-- STEP 1 -->
@@ -92,19 +92,30 @@ footer{margin-top:40px;font-family:var(--ui);font-size:13px;color:var(--muted)}
     </div>
 
     <h2>Your answers</h2>
-    <p>A court of the jurisdiction whose law you chose is seised of each case. Before choosing the applicable law, it must decide what kind of question it faces. In one or two lines: <strong>under which legal category would that court place the question, and on what basis?</strong> There is no answer expected to be the same across systems.</p>
+    <p>For each case, answer for the law you chose, in one or two lines each. There is no answer expected to be the same across systems, and no list of categories: use your own terms.</p>
+    <ol class="small">
+      <li><strong>(a) Domestic classification.</strong> In a purely domestic case, how would your law classify this claim, and on what basis?</li>
+      <li><strong>(b) Conflicts category.</strong> In this case, which conflicts category (which choice-of-law rule) would a court of your jurisdiction use to find the applicable law, and why?</li>
+      <li><strong>(c) Optional.</strong> Would it matter that the foreign law classifies the claim differently?</li>
+    </ol>
 
     <div class="card case"><h3>Case 1</h3>
       <p>A lends money to B. Repayment falls due. A does nothing for seven years and then sues B. B answers that the claim is time-barred. The law of the forum and the law governing the loan provide different periods.</p>
-      <label for="c1">Category and basis</label><textarea id="c1" maxlength="1500"></textarea>
+      <label for="c1a">(a) Domestic classification</label><textarea id="c1a" maxlength="1200"></textarea>
+      <label for="c1b">(b) Conflicts category</label><textarea id="c1b" maxlength="1200"></textarea>
+      <label for="c1c">(c) Optional: does the foreign classification matter?</label><textarea id="c1c" maxlength="800" style="min-height:56px"></textarea>
     </div>
     <div class="card case"><h3>Case 2</h3>
-      <p>Two years before dying, C gave the family flat to C's spouse D, to whom C had been married for 25 years. C's children from a first marriage claim that the gift must be taken into account in their share of C's estate, or reduced to protect it.</p>
-      <label for="c2">Category and basis</label><textarea id="c2" maxlength="1500"></textarea>
+      <p>C and D, nationals of two different States, had lived for 25 years in a third State. Two years before dying, C gave the family flat to D, C's spouse. C's children from a first marriage claim that the gift must be taken into account in their share of C's estate, or reduced to protect it.</p>
+      <label for="c2a">(a) Domestic classification</label><textarea id="c2a" maxlength="1200"></textarea>
+      <label for="c2b">(b) Conflicts category</label><textarea id="c2b" maxlength="1200"></textarea>
+      <label for="c2c">(c) Optional: does the foreign classification matter?</label><textarea id="c2c" maxlength="800" style="min-height:56px"></textarea>
     </div>
     <div class="card case"><h3>Case 3</h3>
       <p>E and F, two companies established in different countries, negotiate for eight months on a joint venture. F tells E in writing that signature is “a formality”. E, relying on this, hires staff and rents premises. F then ends the negotiations without reason. E claims compensation for its wasted expenditure.</p>
-      <label for="c3">Category and basis</label><textarea id="c3" maxlength="1500"></textarea>
+      <label for="c3a">(a) Domestic classification</label><textarea id="c3a" maxlength="1200"></textarea>
+      <label for="c3b">(b) Conflicts category</label><textarea id="c3b" maxlength="1200"></textarea>
+      <label for="c3c">(c) Optional: does the foreign classification matter?</label><textarea id="c3c" maxlength="800" style="min-height:56px"></textarea>
     </div>
     <p class="err" id="err1" role="alert"></p>
     <button id="send1">Send my answers and see the models</button>
@@ -139,7 +150,7 @@ footer{margin-top:40px;font-family:var(--ui);font-size:13px;color:var(--muted)}
   <!-- STEP 3 -->
   <section id="step3" class="hidden">
     <h2>Thank you</h2>
-    <p>Your answers are recorded. I will show the comparison on Sunday at 15.10 (Session X), and send the full table to all participants through the organisers after the conference.</p>
+    <p>Your answers are recorded. I will show the comparison on Sunday at 14.30 (Session X), and send the full table to all participants through the organisers after the conference.</p>
     <button class="ghost" id="showResults">See the answers so far</button>
   </section>
 
@@ -169,7 +180,7 @@ let session = store.get('session'); // {id, law, models}
 function lawValue(){ return $('law').value==='other' ? ('Other: '+$('lawOther').value.trim()) : $('law').value; }
 $('law').addEventListener('change',()=>$('lawOther').classList.toggle('hidden',$('law').value!=='other'));
 $('partner').addEventListener('change',()=>$('contact').classList.toggle('hidden',!$('partner').checked));
-['c1','c2','c3'].forEach(id=>{ const v=store.get('draft:'+id); if(v) $(id).value=v; $(id).addEventListener('input',()=>store.set('draft:'+id,$(id).value)); });
+['c1a','c1b','c1c','c2a','c2b','c2c','c3a','c3b','c3c'].forEach(id=>{ const v=store.get('draft:'+id); if(v) $(id).value=v; $(id).addEventListener('input',()=>store.set('draft:'+id,$(id).value)); });
 
 function show(step){
   ['step1','step2','step3'].forEach((s,i)=>{ $(s).classList.toggle('hidden',s!==step); $('st'+(i+1)).classList.toggle('on',['step1','step2','step3'].indexOf(step)>=i); });
@@ -198,8 +209,8 @@ $('send1').addEventListener('click', async ()=>{
   $('err1').textContent='';
   const law=lawValue();
   if(!$('law').value || (law.startsWith('Other') && law.length<9)){ $('err1').textContent='Please choose the law you answer for.'; return; }
-  const answers={c1:$('c1').value.trim(),c2:$('c2').value.trim(),c3:$('c3').value.trim()};
-  if(!answers.c1 && !answers.c2 && !answers.c3){ $('err1').textContent='Please answer at least one case.'; return; }
+  const answers={}; ['c1a','c1b','c1c','c2a','c2b','c2c','c3a','c3b','c3c'].forEach(id=>answers[id]=$(id).value.trim());
+  if(!Object.values(answers).some(v=>v)){ $('err1').textContent='Please answer at least one case.'; return; }
   $('send1').disabled=true;
   try{
     const res = await post('/s1',{law, years:$('years').value, role:$('role').value, answers, ua_lang:navigator.language||''});
@@ -219,7 +230,7 @@ $('send2').addEventListener('click', async ()=>{
   $('send2').disabled=true;
   try{
     await post('/s2',{id:session.id, codes, reasons, reasonsText:$('reasonsText').value.trim(), problem:$('problem').value.trim(), partner:$('partner').checked, contact:$('partner').checked?$('contact').value.trim():''});
-    store.set('done',true); ['c1','c2','c3'].forEach(id=>store.set('draft:'+id,null));
+    store.set('done',true); ['c1a','c1b','c1c','c2a','c2b','c2c','c3a','c3b','c3c'].forEach(id=>store.set('draft:'+id,null));
     show('step3');
   }catch(e){ $('err2').textContent='The connection failed. Please try again in a moment.'; }
   finally{ $('send2').disabled=false; }
