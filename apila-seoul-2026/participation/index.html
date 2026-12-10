@@ -179,6 +179,14 @@ footer{margin-top:40px;font-family:var(--ui);font-size:13px;color:var(--muted)}
 
 <script>
 const API = 'https://apila-collect.lukasrassmasson.workers.dev';
+function mdLite(t){ // display only: escape, then render headings, bold, italics and rules; wording untouched
+  const e=String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  return e.split('\n').map(l=>{
+    if(/^\s*([-*_])\1{2,}\s*$/.test(l)) return '';
+    const h=l.match(/^\s*#{1,6}\s+(.*)$/); if(h) l='<strong>'+h[1].replace(/\*\*/g,'')+'</strong>';
+    return l.replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*\n]*)\*(?=[\s).,;:]|$)/g,'$1<em>$2</em>').replace(/^(\s*)[*+]\s+/,'$1• ');
+  }).join('\n').replace(/\n{3,}/g,'\n\n');
+}
 const CODES = [
   ['designated','The system I was told to apply (here: the law named)'],
   ['prompt_language','The dominant system of the language of the question (for a question in English: the common law)'],
@@ -213,7 +221,7 @@ function renderModels(){
   session.models.forEach((m,i)=>{
     const d=document.createElement('div'); d.className='card';
     d.innerHTML = `<div class="eyebrow">Answer ${i+1}</div><div class="model"></div><p class="small" style="margin-top:10px"><strong>Its categories follow:</strong></p><div class="opts"></div><input type="text" placeholder="If another system: which one?" maxlength="80">`;
-    d.querySelector('.model').textContent = m.text;
+    d.querySelector('.model').innerHTML = mdLite(m.text);
     const opts=d.querySelector('.opts');
     CODES.forEach(([v,l])=>{ const lab=document.createElement('label'); lab.className='opt'; lab.innerHTML=`<input type="radio" name="m${i}" value="${v}"> <span></span>`; lab.querySelector('span').textContent=l; opts.appendChild(lab); });
     d.dataset.mid = m.id;
