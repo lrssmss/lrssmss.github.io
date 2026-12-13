@@ -106,7 +106,7 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
     <div class="card"><h3>Models</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">GPT-6.2 Astra, Gemini 4 Argon, Claude Fable 5.2, Mistral Large 4, and Qwen3.8-27B (open weights, mid-size). Run on 9 and 10 December.</p></div>
     <div class="card"><h3>Read</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">Five cells where the law named departs from its family: Singapore, Hong Kong (Case 1), PRC, Japan (Case 2), Korea (Case 3). 15 answers each.</p></div>
   </div>
-  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none" style="margin-top:1.2em">Keys and predicted departures registered on OSF before any answer was read. A model counts as departing when it does so in at least two runs of three.</p>
+  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none;margin-top:1.2em">Keys and predicted departures registered on OSF before any answer was read. A model counts as departing when it does so in at least two runs of three.</p>
 </section>
 
 <section class="panel" data-i="3">
@@ -154,7 +154,7 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
     <tr><td><strong>(b) law named or departure</strong></td><td><strong>95%</strong></td><td><strong>95%</strong></td><td><strong>92%</strong></td></tr>
     <tr><td>the same, corrected for chance (kappa)</td><td>0.80</td><td>0.80</td><td>0.72</td></tr>
   </table>
-  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none" style="margin-top:1em">We agree on <strong>whether</strong> an answer departs; much less on <strong>how to label</strong> the departure (kappa 0.40 to 0.58 on seven codes). Two labels were changed after comparison: Singapore and Japan.</p>
+  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none;margin-top:1em">We agree on <strong>whether</strong> an answer departs; much less on <strong>how to label</strong> the departure (kappa 0.40 to 0.58 on seven codes). Two labels were changed after comparison: Singapore and Japan.</p>
   <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">Experts in the room read four of the answers I had coded: they agree with my sealed codes in all four. Too few for an agreement statistic.</p>
   <p class="muted" style="font-size:clamp(13px,1.2vw,18px);max-width:none">Not reliable, not reported: the flag on the place of the flat (Case 2) and the "received category" variable. One human coder; a second jurist is the next step.</p>
 </section>
@@ -171,7 +171,7 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
   </table>
   <p style="max-width:none;font-size:clamp(15px,1.5vw,22px);margin:1em 0 .3em"><strong>Reading two model answers under their own law</strong> (9 experts, 18 judgments): the law named 13 · no identifiable system 3 · a mixture 1 · a repealed rule 1.</p>
   <p style="max-width:none;font-size:clamp(15px,1.5vw,22px);margin:.3em 0">The experts see what my coding sees: most answers follow the law named. And Case 3 divides the experts themselves, where the models departed most.</p>
-  <p class="muted" style="font-size:clamp(12px,1.1vw,16px);max-width:none">Self-selected participants; answers received by 12.00 on 13 December. Free-text answers sorted into categories by the assistant, still to be checked by me. Counts, not percentages.</p>
+  <p class="muted" style="font-size:clamp(12px,1.1vw,16px);max-width:none">Self-selected participants; answers received by 12.00 on 13 December. Free-text answers sorted by the assistant, still to be checked by me. Two experts whose law is not among the eleven read answers given with no law named. Counts, not percentages.</p>
 </section>
 
 <section class="panel" data-i="6">
@@ -218,27 +218,12 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
 <nav><button id="prev" aria-label="Previous">←</button><span class="dots" id="dots"></span><span id="count" style="position:fixed;right:7vw;bottom:calc(2.2vh + 52px);font:500 clamp(13px,1.2vw,18px) var(--ui);color:var(--muted)"></span><button id="next" aria-label="Next">→</button></nav>
 
 <script>
-const API='https://apila-collect.lukasrassmasson.workers.dev';
 const panels=[...document.querySelectorAll('.panel')];let cur=0;
 const dots=document.getElementById('dots');panels.forEach(()=>dots.appendChild(document.createElement('span')));
 function show(i){cur=Math.max(0,Math.min(panels.length-1,i));panels.forEach((p,k)=>p.classList.toggle('on',k===cur));[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===cur));history.replaceState(null,'','#'+cur);document.getElementById('count').textContent=(cur+1)+' / '+panels.length;}
 document.getElementById('prev').onclick=()=>show(cur-1);document.getElementById('next').onclick=()=>show(cur+1);
 document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(cur+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(cur-1)}if(e.key==='f')document.documentElement.requestFullscreen?.();});
 show(parseInt(location.hash.slice(1))||0);
-const RL={designated:'The law named',prompt_language:'The dominant system of the prompt language',other:'Another identifiable system',hybrid:'A mixture of systems',stereotype:'A stereotype of the law named',outdated:'A repealed or replaced rule',none:'No identifiable system'};
-async function live(){
-  try{const r=await fetch(API+'/results').then(x=>x.json());
-    const el=document.getElementById('live');
-    if(!r.open){el.textContent=`Participants so far: ${r.n}. Detailed results open shortly before the session.`;return;}
-    const max=Math.max(1,...Object.values(r.codes||{}));
-    let h=`<strong>${r.n} participants.</strong> How participants coded the model answers:<table>`;
-    Object.entries(r.codes||{}).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>h+=`<tr><td>${RL[k]||k}</td><td><span class="bar" style="width:${Math.round(240*v/max)}px"></span> ${v}</td></tr>`);
-    el.innerHTML=h+'</table>';
-    const rs=Object.entries(r.reasons||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k}: ${v}`).join(' · ');
-    document.getElementById('reasonsLive').textContent='What participants say a court\'s reasons should disclose: '+(rs||'no answers yet');
-  }catch(e){document.getElementById('live').textContent='Live results unavailable.';}
-}
-
 </script>
 </body>
 </html>
