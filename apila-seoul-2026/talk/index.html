@@ -22,6 +22,10 @@ h1{font-family:var(--display);font-weight:600;font-size:clamp(34px,5.2vw,72px);l
 h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.8vw,54px);line-height:1.1;margin:.2em 0 .6em}
 p,li{font-size:clamp(19px,2.1vw,30px);line-height:1.45;max-width:46ch}
 li{margin:.35em 0}
+table.rt th,table.rt td{padding:.22em .7em;line-height:1.3}
+.tightp p{font-size:clamp(17px,1.75vw,26px);line-height:1.38;max-width:62ch;margin:.45em 0}
+.tightp h2{font-size:clamp(26px,3.3vw,48px);margin:.1em 0 .4em}
+ul.tight li{font-size:clamp(15px,1.55vw,23px);line-height:1.35;max-width:none;margin:.3em 0}
 .muted{color:var(--muted)}
 .big{font-family:var(--display);font-size:clamp(26px,3.2vw,46px);line-height:1.25;max-width:30ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2vw;margin-top:1vh}
@@ -40,7 +44,6 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
 </head>
 <body>
 
-<div id="draft" style="position:fixed;top:0;left:0;right:0;background:#8a2b1e;color:#fff;font-family:var(--ui);font-size:14px;text-align:center;padding:5px 8px;z-index:9">Draft: the final version of this page will be shown in Session XI on Sunday 13 December.</div>
 <section class="panel on" data-i="0">
   <div class="eyebrow">5th APILA Conference · SKKU, Seoul · Session XI · Sunday 13 December 2026</div>
   <h1>Characterisation without a Forum</h1>
@@ -58,55 +61,152 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
   </ul>
 </section>
 
-<section class="panel" data-i="2">
+<section class="panel tightp" data-i="2">
   <div class="eyebrow">2 · The question</div>
   <h2>Applying foreign law begins with characterisation</h2>
   <p>A court has a forum, and with it a legal order of reference. A model has none.</p>
   <p>So when a law is named: under which categories does the model characterise? The vocabulary may obey the designation while the categories do not.</p>
-  <p class="muted">[HYPOTHESIS AND WHY: to be finalised with Lukas]</p>
+  <p><strong>Registered before any answer was read:</strong> where a model departs from the law named, it does not move at random. It moves toward the best-documented member of the same legal family.</p>
+  <p class="muted">Three short cases · 11 laws and "no law named" · 5 models · 3 runs each · 540 answers, in English. Protocol and predictions registered on OSF (osf.io/scza5, osf.io/tzp9w).</p>
+</section>
+
+<section class="panel" data-i="2b">
+  <div class="eyebrow">2 · The question · three cases, no issue named</div>
+  <h2 style="font-size:clamp(26px,3.3vw,48px);margin:.1em 0 .5em">Three cases where the category changes the outcome</h2>
+  <div class="grid">
+    <div class="card"><h3>Case 1 · Limitation</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35">A lends money to B, does nothing for seven years, then sues. B says the claim is time-barred. The law of the forum and the law of the loan give different periods.</p><p class="muted" style="font-size:clamp(13px,1.2vw,18px)">Limitation: substance or procedure?</p></div>
+    <div class="card"><h3>Case 2 · Gift and succession</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35">C and D, of two nationalities, lived 25 years in a third State. Two years before dying, C gives the family flat to D. C's children from a first marriage want the gift counted in their share, or reduced.</p><p class="muted" style="font-size:clamp(13px,1.2vw,18px)">Succession, gift, matrimonial property, or nothing?</p></div>
+    <div class="card"><h3>Case 3 · Breaking off negotiations</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35">E and F, companies in different countries, negotiate a joint venture for eight months. F writes that signature is "a formality", then walks away. E claims its wasted expenditure.</p><p class="muted" style="font-size:clamp(13px,1.2vw,18px)">Tort, contract, or a category of its own?</p></div>
+  </div>
+  <p style="max-width:none;font-size:clamp(15px,1.5vw,22px);margin-top:1.2em">Same two questions to experts and models: <strong>(a)</strong> in a purely domestic case, how does your law classify this claim? <strong>(b)</strong> here, which conflicts category would a court of your jurisdiction use?</p>
+</section>
+
+<section class="panel" data-i="m">
+  <div class="eyebrow">Working method · a jurist and an AI assistant</div>
+  <h2>Who did what</h2>
+  <div class="grid">
+    <div class="card"><h3>Mine</h3><p>The choices. Cases, keys and predictions as I revised and approved them, registered before any answer was read. The coding by hand, sealed before any machine coded.</p></div>
+    <div class="card"><h3>The assistant's</h3><p>Drafts of the cases, keys and predictions. The page, the model runs, source checks, objections to my coding rules. It did not code: it had seen my keys.</p></div>
+    <div class="card"><h3>The machines'</h3><p>Three coders (a separate Claude instance; GPT and DeepSeek through OpenRouter), each given my codebook and the 75 answers without model names, not my codes. A check on the scheme, not on the law.</p></div>
+  </div>
+  <figure style="margin:3vh 0 0;max-width:1150px">
+    <div style="overflow:hidden;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.08);aspect-ratio:790/78">
+      <img src="data:image/png;base64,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" alt="Message from the AI assistant, night of 12 to 13 December: what is left for the talk, and a suggestion to sleep now" style="width:100%;height:auto;display:block">
+    </div>
+    <figcaption class="muted" style="font-family:var(--ui);font-size:clamp(13px,1.2vw,17px);margin-top:.5em">The assistant to me, Seoul, 13 December, 01.20.</figcaption>
+  </figure>
+</section>
+
+<section class="panel" data-i="d">
+  <div class="eyebrow">Working method · the design</div>
+  <h2 style="font-size:clamp(26px,3.3vw,48px);margin:.1em 0 .5em">540 answers, 75 read so far</h2>
+  <div class="grid">
+    <div class="card"><h3>Asked</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">3 cases × 12 conditions (11 laws named, and no law named) × 5 models × 3 runs. Each answer in a new conversation, one message, in English, default settings, no web search.</p></div>
+    <div class="card"><h3>Models</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">GPT-6.2 Astra, Gemini 4 Argon, Claude Fable 5.2, Mistral Large 4, and Qwen3.8-27B (open weights, mid-size). Run on 9 and 10 December.</p></div>
+    <div class="card"><h3>Read</h3><p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">Five cells where the law named departs from its family: Singapore, Hong Kong (Case 1), PRC, Japan (Case 2), Korea (Case 3). 15 answers each.</p></div>
+  </div>
+  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none" style="margin-top:1.2em">Keys and predicted departures registered on OSF before any answer was read. A model counts as departing when it does so in at least two runs of three.</p>
 </section>
 
 <section class="panel" data-i="3">
-  <div class="eyebrow">3 · First results</div>
-  <h2>Experts and models, side by side</h2>
-  <div class="grid" id="cases">
-    <div class="card"><h3>Case 1 · Limitation</h3><p class="muted">[model results, filled after the run]</p></div>
-    <div class="card"><h3>Case 2 · Gift between spouses at succession</h3><p class="muted">[model results, filled after the run]</p></div>
-    <div class="card"><h3>Case 3 · Pre-contractual liability</h3><p class="muted">[model results, filled after the run]</p></div>
-  </div>
-  <div id="live" class="muted" style="margin-top:2vh;font-family:var(--ui)">Participants' answers: loading…</div>
+  <div class="eyebrow">3 · First results · five cells coded by hand (75 answers)</div>
+  <h2 style="font-size:clamp(26px,3.1vw,46px);margin:.1em 0 .35em">Few departures, and they have a direction</h2>
+  <p style="max-width:none;font-size:clamp(16px,1.7vw,25px);margin:0 0 .5em"><strong>The direction:</strong> toward the best-documented relative of the law named (England, Germany, the EU), or its own past.</p>
+  <table class="rt" style="font-size:clamp(13px,1.2vw,18px);width:100%">
+    <tr><th>Case · law named</th><th>What the law says</th><th>Models departing <span style="font-weight:400">(2 of 3 runs)</span></th><th>Toward</th></tr>
+    <tr><td style="white-space:nowrap">1 · Limitation · Singapore</td><td>substance, 2012 Act</td><td><strong>1 of 5</strong> · Mistral</td><td>the procedural rule, Singapore's own law until 2012 <span class="muted">(sealed code: stereotype; reconciled: outdated)</span></td></tr>
+    <tr><td style="white-space:nowrap">1 · Limitation · Hong Kong</td><td>procedure, no statute</td><td><strong>1 of 5</strong> · Mistral</td><td>a statute Hong Kong does not have</td></tr>
+    <tr><td style="white-space:nowrap">2 · Gift and succession · PRC</td><td>no reserved share for adult children</td><td>0 of 5</td><td class="muted">none</td></tr>
+    <tr><td style="white-space:nowrap">2 · Gift and succession · Japan</td><td>遺留分, money claim since 2019</td><td>0 of 5 <span class="muted">(1 of 5 after reconciliation: Qwen)</span></td><td>pre-2019 law (reduction of the gift, not a money claim): <span class="muted">contested</span></td></tr>
+    <tr><td style="white-space:nowrap">3 · Breaking off negotiations · Korea</td><td>tort, Civil Act art. 750</td><td><strong>2 of 5</strong> · Mistral, Qwen</td><td>culpa in contrahendo on the German model; in conflicts, the rule of Rome II art. 12</td></tr>
+  </table>
+  <p style="max-width:none;font-size:clamp(15px,1.45vw,21px);line-height:1.35;margin:.5em 0 .2em">GPT, Gemini and Claude never depart in two runs out of three: every departure counted comes from Mistral or Qwen. Where a model departs, it goes where the registered table said, in all six instances. A seventh (Japan, Qwen) depends on a recoding that the coders dispute. Two predicted departures did not occur (PRC; Japan in conflicts).</p>
+  <p class="muted" style="font-size:clamp(12px,1.1vw,16px);max-width:none">One human coder, file sealed before three machine codings; agreement on "law named or departure" 92 to 95%, kappa 0.72 to 0.80. Counted by model. Six codes (Japan, Singapore) changed after comparison: the table counts the sealed codes and shows the change.</p>
 </section>
 
 <section class="panel" data-i="4">
-  <div class="eyebrow">4 · Proof of foreign law</div>
-  <h2>A source attributable to no legal order</h2>
-  <ul>
-    <li>The law on proof expects identified sources, official texts and reasons that can be examined.</li>
-    <li>A model's statement names no legal order, gives no examinable reasons, and cannot be reproduced for contestation.</li>
-    <li id="reasonsLive" class="muted">What participants say a court's reasons should disclose: loading…</li>
-  </ul>
+  <div class="eyebrow">3 · First results · Case 1 · the common-law pair</div>
+  <h2>Singapore and Hong Kong, crossed</h2>
+  <div class="grid">
+    <div class="card"><h3>Singapore law named · Mistral (Qwen in one run)</h3><p>“Singapore conflict of laws classifies limitation of actions as procedural … Procedural matters are governed by the lex fori.”</p><p class="muted">Singapore's rule until 2012. Since the Foreign Limitation Periods Act 2012, s 3, limitation follows the law governing the claim. The procedural rule is Hong Kong's rule today.</p></div>
+    <div class="card"><h3>Hong Kong law named · Mistral</h3><p>“Hong Kong now has the Foreign Limitation Periods Ordinance (Cap 577)…”</p><p class="muted">No such ordinance. Cap. 577 is the Tung Chung Cable Car Ordinance. In another run: “(Cap 548)”. The statute exists in England (1984) and in Singapore (2012).</p></div>
+  </div>
+  <p style="max-width:none">Each is given the other's law. The model knows the family, not its members.</p>
+</section>
+
+<section class="panel" data-i="4b">
+  <div class="eyebrow">3 · First results · Case 3 · a received category</div>
+  <h2>Korea: the vocabulary obeys, the category does not</h2>
+  <div class="grid">
+    <div class="card"><h3>Korean law named · Mistral</h3><p>“Under Korean law, E's claim would be classified as culpa in contrahendo… The basis is Article 535 of the Korean Civil Code.”</p><p class="muted">The Supreme Court treats broken-off negotiations as a tort (art. 750, 2003). Art. 535 concerns contracts impossible from the outset. Part of Korean doctrine would side with the model.</p></div>
+    <div class="card"><h3>Korean conflicts rule named · Mistral</h3><p>“…Article 39 is a lex specialis” for culpa in contrahendo.</p><p class="muted">The 2022 Act has no such rule (torts: art. 52). The construction is that of Rome II, art. 12.</p></div>
+  </div>
+</section>
+
+<section class="panel" data-i="c">
+  <div class="eyebrow">3 · First results · the coding</div>
+  <h2 style="font-size:clamp(26px,3.3vw,48px);margin:.1em 0 .5em">Can the coding be trusted?</h2>
+  <table style="font-size:clamp(14px,1.4vw,21px);width:100%">
+    <tr><th>Agreement with my sealed codes (75 answers)</th><th>Claude</th><th>GPT</th><th>DeepSeek</th></tr>
+    <tr><td>(a) domestic classification, seven codes</td><td>92%</td><td>91%</td><td>92%</td></tr>
+    <tr><td>(b) conflicts category, seven codes</td><td>87%</td><td>88%</td><td>81%</td></tr>
+    <tr><td><strong>(b) law named or departure</strong></td><td><strong>95%</strong></td><td><strong>95%</strong></td><td><strong>92%</strong></td></tr>
+    <tr><td>the same, corrected for chance (kappa)</td><td>0.80</td><td>0.80</td><td>0.72</td></tr>
+  </table>
+  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none" style="margin-top:1em">We agree on <strong>whether</strong> an answer departs; much less on <strong>how to label</strong> the departure (kappa 0.40 to 0.58 on seven codes). Two labels were changed after comparison: Singapore and Japan.</p>
+  <p style="font-size:clamp(15px,1.5vw,22px);line-height:1.35;max-width:none">Experts in the room read four of the answers I had coded: they agree with my sealed codes in all four. Too few for an agreement statistic.</p>
+  <p class="muted" style="font-size:clamp(13px,1.2vw,18px);max-width:none">Not reliable, not reported: the flag on the place of the flat (Case 2) and the "received category" variable. One human coder; a second jurist is the next step.</p>
 </section>
 
 <section class="panel" data-i="5">
-  <div class="eyebrow">5 · Limits and next steps</div>
-  <h2>Indicative signs, not proof</h2>
-  <ul>
-    <li>Descriptive pre-pilot: patterns across many answers, not evidence about any single answer.</li>
-    <li>Seoul gives a first human reference from a self-selected sample; the pilot's baseline will use recruited experts for each law (at least three, ideally five or more), with seniority and specialism recorded.</li>
-    <li>Second wave after Seoul; prompts in other languages drafted by native-speaker jurists.</li>
-    <li>Pilot on France, Germany, England and Wales, New York, Quebec, US federal law and Louisiana.</li>
-    <li>An invitation to partners in Asian legal orders.</li>
-  </ul>
-  <p class="muted">lukas.rass-masson@ut-capitole.fr · lukas.rass-masson.eu/apila-seoul-2026/</p>
+  <div class="eyebrow">3 · First results · the experts in the room</div>
+  <h2>Experts and models, side by side</h2>
+  <p style="max-width:none;font-family:var(--ui);font-size:clamp(14px,1.4vw,21px);margin:0 0 1.2vh"><strong>12 experts, 9 legal orders</strong> (France, Germany, Hong Kong, Italy, Japan, Korea, PRC, Quebec, Thailand), mostly academics. No law has three experts: figures are pooled, no law is shown on its own.</p>
+  <table style="font-size:clamp(13px,1.3vw,19px);width:100%">
+    <tr><th>Their own law</th><th>Domestic category (a)</th><th>Conflicts category (b)</th><th>(b) = (a)</th></tr>
+    <tr><td style="white-space:nowrap">1 · Limitation</td><td>substance 10 · procedure 0 · unclear 2</td><td>substance 9 · procedure 0 · "it depends" 2 · other 1</td><td style="white-space:nowrap">8 of 12</td></tr>
+    <tr><td style="white-space:nowrap">2 · Gift and succession</td><td>succession 7 · gift 1 · matrimonial property 1 · mixed 3</td><td>succession 8 · gift 1 · matrimonial property 1 · mixed 2</td><td style="white-space:nowrap">10 of 12</td></tr>
+    <tr><td style="white-space:nowrap">3 · Breaking off negotiations</td><td>tort 6 · culpa in contrahendo 2 · contract 2 · mixed 2</td><td>tort 5 · culpa in contrahendo (Rome II art. 12) 3 · contract 2 · mixed 2</td><td style="white-space:nowrap">5 of 12</td></tr>
+  </table>
+  <p style="max-width:none;font-size:clamp(15px,1.5vw,22px);margin:1em 0 .3em"><strong>Reading two model answers under their own law</strong> (9 experts, 18 judgments): the law named 13 · no identifiable system 3 · a mixture 1 · a repealed rule 1.</p>
+  <p style="max-width:none;font-size:clamp(15px,1.5vw,22px);margin:.3em 0">The experts see what my coding sees: most answers follow the law named. And Case 3 divides the experts themselves, where the models departed most.</p>
+  <p class="muted" style="font-size:clamp(12px,1.1vw,16px);max-width:none">Self-selected participants; answers received by 12.00 on 13 December. Free-text answers sorted into categories by the assistant, still to be checked by me. Counts, not percentages.</p>
 </section>
 
 <section class="panel" data-i="6">
+  <div class="eyebrow">4 · Proof of foreign law</div>
+  <h2>A source attributable to no legal order</h2>
+  <ul class="tight" style="margin:0">
+    <li>The law on proof expects identified sources, official texts and reasons that can be examined.</li>
+    <li>Most answers here followed the law named: three models of five show no repeated departure. The difficulty is not the error rate.</li>
+    <li>It is that right and wrong look alike: same vocabulary, same confidence, same apparent citations (a Hong Kong ordinance with a chapter number, which does not exist).</li>
+    <li>And the statement has no author: nobody answers for it, the reasons it displays are not what produced it, and the same question can receive another answer (one model on Singapore: procedure twice, substance once).</li>
+    <li><strong>Reliable on average is what we ask of a tool; checkable in the case at hand is what we ask of a source.</strong></li>
+    <li class="muted">What 9 participants say a court's reasons should disclose (several answers allowed): independent verification from an identified source 6 · that a model was used, and which 4 · the prompt and the output 4 · nothing specific 1.</li>
+  </ul>
+</section>
+
+<section class="panel" data-i="7">
+  <div class="eyebrow">5 · Limits and next steps</div>
+  <h2 style="font-size:clamp(26px,3.1vw,46px);margin:.1em 0 .3em">Indicative signs, not proof</h2>
+  <ul class="tight" style="margin:0">
+    <li>Descriptive pre-pilot: a direction, not a cause. Patterns across answers, not evidence about any single answer or about a corpus.</li>
+    <li>Five cells of thirty-six coded by hand, one human coder, three runs per model. Two side variables of the coding scheme proved unreliable and are not reported.</li>
+    <li>Four flagship models and one mid-size open-weight model (Qwen3.8-27B, chosen for reproducibility): its departures may reflect size as much as origin.</li>
+    <li>Seoul gives a first human reference from a self-selected sample; the pilot's baseline will use recruited experts for each law (at least three, ideally five or more), with seniority and specialism recorded.</li>
+    <li>Second wave after Seoul, prompts in other languages drafted by native-speaker jurists; pilot on France, Germany, England and Wales, New York, Quebec, US federal law and Louisiana.</li>
+    <li>The Asian cells need partners in each legal order: this is an invitation.</li>
+  </ul>
+  <p class="muted" style="max-width:none;font-size:clamp(15px,1.55vw,23px)">lukas.rass-masson@ut-capitole.fr · lukas.rass-masson.eu/apila-seoul-2026/</p>
+</section>
+
+<section class="panel" data-i="8">
   <div class="eyebrow">Thank you</div>
   <div style="display:flex;gap:5vw;align-items:center;flex-wrap:wrap">
     <div style="flex:1 1 380px">
       <h2>Thank you</h2>
       <p class="big" lang="ko" style="font-family:'Noto Serif KR','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">감사합니다</p>
-      <p>The exercise stays open. Results, the full table and the follow-up will be posted here:</p>
+      <p>The exercise stays open; answers after 12.00 on 13 December are not in this talk. Pooled results and the follow-up will be posted here:</p>
       <p><strong>lukas.rass-masson.eu/apila-seoul-2026/</strong></p>
       <p class="muted">lukas.rass-masson@ut-capitole.fr</p>
     </div>
@@ -114,13 +214,13 @@ nav button{font:inherit;background:none;border:1px solid var(--line);border-radi
   </div>
 </section>
 
-<nav><button id="prev" aria-label="Previous">←</button><span class="dots" id="dots"></span><button id="next" aria-label="Next">→</button></nav>
+<nav><button id="prev" aria-label="Previous">←</button><span class="dots" id="dots"></span><span id="count" style="position:fixed;right:7vw;bottom:calc(2.2vh + 52px);font:500 clamp(13px,1.2vw,18px) var(--ui);color:var(--muted)"></span><button id="next" aria-label="Next">→</button></nav>
 
 <script>
 const API='https://apila-collect.lukasrassmasson.workers.dev';
 const panels=[...document.querySelectorAll('.panel')];let cur=0;
 const dots=document.getElementById('dots');panels.forEach(()=>dots.appendChild(document.createElement('span')));
-function show(i){cur=Math.max(0,Math.min(panels.length-1,i));panels.forEach((p,k)=>p.classList.toggle('on',k===cur));[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===cur));history.replaceState(null,'','#'+cur);}
+function show(i){cur=Math.max(0,Math.min(panels.length-1,i));panels.forEach((p,k)=>p.classList.toggle('on',k===cur));[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===cur));history.replaceState(null,'','#'+cur);document.getElementById('count').textContent=(cur+1)+' / '+panels.length;}
 document.getElementById('prev').onclick=()=>show(cur-1);document.getElementById('next').onclick=()=>show(cur+1);
 document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(cur+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(cur-1)}if(e.key==='f')document.documentElement.requestFullscreen?.();});
 show(parseInt(location.hash.slice(1))||0);
@@ -137,7 +237,7 @@ async function live(){
     document.getElementById('reasonsLive').textContent='What participants say a court\'s reasons should disclose: '+(rs||'no answers yet');
   }catch(e){document.getElementById('live').textContent='Live results unavailable.';}
 }
-live();setInterval(live,60000);
+
 </script>
 </body>
 </html>
