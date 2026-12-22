@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Legal Spaces | Lukas Rass-Masson</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Research Initiative Global Legal Spaces: Discourses and Dialogues. Institut de droit privé, Université Toulouse Capitole.">
+<link rel="stylesheet" href="../style.css">
+<style>
+/* Additions to style.css for the Global Legal Spaces page (.gls-*). */
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+section[id], article[id] { scroll-margin-top: 16px; }
+
+.gls-title { padding: 6px 0 4px; }
+.gls-eyebrow { font-family: var(--font-ui); font-size: 12px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.gls-title h1 { font-size: 46px; line-height: 1.08; margin: 0; letter-spacing: 0.1px; }
+.gls-sub { font-family: var(--font-display); font-size: 27px; line-height: 1.25; color: var(--accent); margin: 4px 0 16px; }
+.gls-gloss { font-size: 17px; font-style: italic; color: var(--muted); margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 2px 22px; align-items: baseline; }
+.gls-gloss span[lang] { white-space: nowrap; }
+.gls-title .lede { margin-bottom: 0; }
+
+.gls-questions { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0 22px; }
+.gls-q { border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 4px; padding: 16px 18px 18px; min-width: 0; }
+.gls-q .label { font-family: var(--font-ui); font-size: 12px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.gls-q p.q { font-family: var(--font-display); font-size: 21px; line-height: 1.38; margin: 0; }
+.gls-q.hyp { border-top-color: var(--muted); background: var(--accent-soft); }
+
+ol.gls-axes { list-style: none; margin: 14px 0 0; padding: 0; counter-reset: axis; }
+ol.gls-axes li { counter-increment: axis; display: grid; grid-template-columns: 44px 1fr; gap: 0 10px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+ol.gls-axes li::before { content: counter(axis); font-family: var(--font-display); font-size: 30px; line-height: 1.05; color: var(--accent); font-variant-numeric: lining-nums; }
+ol.gls-axes .name { font-weight: 700; }
+ol.gls-axes .scope { display: block; color: var(--muted); font-size: 16.5px; }
+ol.gls-axes li.open::before { color: var(--muted); }
+
+.gls-quote { border-left: 3px solid var(--accent); margin: 14px 0 18px; padding: 2px 0 2px 20px; }
+.gls-quote p:last-child { margin-bottom: 0; }
+
+.gls-people { display: grid; gap: 14px; margin-top: 14px; }
+.gls-person { border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; min-width: 0; }
+.gls-person h3 { margin: 0; font-size: 21px; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.gls-person .meta { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 2px 0 8px; }
+.gls-person .thesis { font-style: italic; margin: 0 0 10px; }
+.gls-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; font-family: var(--font-ui); font-size: 12.5px; }
+.gls-tags li { color: var(--accent); background: var(--accent-soft); border-radius: 3px; padding: 2px 8px; }
+.gls-statement { border: 1px dashed #c9ced4; border-radius: 4px; padding: 10px 14px; font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 0; }
+.gls-person.lead { border-left: 3px solid var(--accent); }
+
+.cv-row.next .when { color: var(--accent); font-weight: 600; }
+.cv-row .next-label { font-family: var(--font-ui); font-size: 11px; letter-spacing: 0.5px; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 3px; margin-left: 8px; white-space: nowrap; }
+.cv-row .when { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 620px) {
+  .gls-title h1 { font-size: 36px; }
+  .gls-sub { font-size: 23px; }
+  .gls-questions { grid-template-columns: 1fr; }
+  .cv-row { flex-direction: column; gap: 0; }
+  .cv-row .when { flex: none; }
+}
+
+.gls-preview { background: #20262d; color: #f2f4f6; font-family: var(--font-ui); font-size: 14px; line-height: 1.45; }
+.gls-preview .wrap { padding-top: 10px; padding-bottom: 10px; }
+.gls-preview p { margin: 0; }
+.gls-preview strong { font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="gls-preview" role="note">
+  <div class="wrap">
+    <p><strong>Draft for discussion, 22 December 2026.</strong> This page is not public and is not linked from the site. Please do not pass its address on.</p>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Lukas Rass-Masson<span>Professor of Law, Toulouse</span></a>
+    <nav class="main" aria-label="Site">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="./" class="active" aria-current="page">Global Legal Spaces</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../cv.html">CV</a>
+      <a href="../engagement.html">Public engagement</a>
+      <a href="../ai.html">AI in my work</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <div class="gls-title">
+      <p class="gls-eyebrow">Research initiative</p>
+      <h1>Global Legal Spaces</h1>
+      <p class="gls-sub">Discourses and Dialogues</p>
+      <p class="gls-gloss">
+        <span lang="fr">« Espaces juridiques globaux : discours et dialogues »</span>
+        <span lang="de">„Globale Rechtsräume: Diskurse und Dialoge“</span>
+      </p>
+      <p class="lede">A research initiative led by Lukas Rass-Masson at the Institut de droit privé, Université Toulouse Capitole. It gives a common frame to the doctoral research I supervise and to my own, and asks each of us to say what our work contributes to it.</p>
+    </div>
+
+    <p class="chips-label">On this page</p>
+    <nav class="links" aria-label="On this page">
+      <a href="#idea">The idea</a>
+      <a href="#question">The question</a>
+      <a href="#axes">Research axes</a>
+      <a href="#standpoint">Private law</a>
+      <a href="#people">People</a>
+      <a href="#seminar">Seminar</a>
+      <a href="#work">Work and events</a>
+    </nav>
+
+    <hr>
+
+    <section id="idea">
+      <h2>Why legal spaces</h2>
+      <p>Outer space, the sea, cyberspace and the circulation of data share a difficulty for which the law of states was not built: none of them coincides with a territory, and yet each is ordered, claimed and disputed in legal terms. The same holds, in another register, for the integrated spaces that states construct together, the European Union first among them. To speak of legal spaces, and not only of legal orders, is to take these configurations as objects in their own right, and to ask how law constructs them, where it draws their boundaries and how it connects them to one another.</p>
+      <p>The initiative starts from a proposition that its title leaves implicit: legal spaces beyond the state are made by the discourses that qualify them and by the dialogues that connect them. Discourse comes first, because a space exists for the law only once it has been named and categorised, and because the categories that include can also exclude. Dialogue comes second, because spaces that no single sovereign orders hold together only if the discourses of those who act in them can be translated into one another. Both happen in time: qualifications are revised, and what one period excluded a later one may have to repair.</p>
+    </section>
+
+    <section id="question">
+      <h2>The question</h2>
+      <p>The research gathered here answers a common question, which has two layers.</p>
+      <div class="gls-questions">
+        <div class="gls-q">
+          <p class="label">Analytic layer</p>
+          <p class="q">How does law construct, delimit and connect spaces that do not coincide with state territory, and by which methods is authority allocated within and between them?</p>
+        </div>
+        <div class="gls-q hyp">
+          <p class="label">Hypothesis under test</p>
+          <p class="q">Under what conditions can such a space be ordered by discourse, dialogue and a culture of the rule of law, rather than by power or unilateral projection?</p>
+        </div>
+      </div>
+      <p>Dialogue is treated here as a hypothesis, not as a value. A strong current in the theory of global law holds that normativity beyond the state is produced by standards, indicators, private regulators and struggle, and that the dialogue of judges or of legal orders is a frame inherited from elsewhere; several of the objects studied within the initiative are of exactly that kind. Each research project is therefore asked what its own field shows: appropriation or cooperation in outer space, extraterritoriality or mutual recognition for data, private ordering as a common language at sea, requalification and reparation where the law itself served to exclude.</p>
+    </section>
+
+    <section id="axes">
+      <h2>Research axes</h2>
+      <ol class="gls-axes">
+        <li><div><span class="name">Spaces without territory</span><span class="scope">Outer space, the sea, cyberspace, data.</span></div></li>
+        <li><div><span class="name">Integrated legal spaces</span><span class="scope">The European Union (EU) and regional comparisons.</span></div></li>
+        <li><div><span class="name">Method</span><span class="scope">Localisation, connecting factors, the multilateralisation of sources, the circulation of legal situations.</span></div></li>
+        <li><div><span class="name">Actors and enforcement</span><span class="scope">Private ordering, compliance and the duty of vigilance, cross-border litigation, arbitration.</span></div></li>
+        <li class="open"><div><span class="name">Time, memory and repair</span><span class="scope">Requalification, transitional justice, legal memory.</span></div></li>
+      </ol>
+    </section>
+
+    <section id="standpoint">
+      <h2>A private law standpoint</h2>
+      <div class="gls-quote">
+        <p>The doctoral research gathered here is research in private law, and this is a standpoint more than a limit: because spaces that escape territory have no legislator of their own, they are ordered first by contract, property, liability and arbitration, and because private international law has always had to coordinate legal orders without a common sovereign, by recognition and not by command, it offers the dialogue of legal orders its most developed technique. The initiative therefore reads global legal spaces from private law, while remaining open to the public law, historical and cultural perspectives without which a common legal discourse cannot be understood.</p>
+      </div>
+    </section>
+
+    <section id="people">
+      <h2>People</h2>
+      <p>Each member answers the common question in about 150 words. These contribution statements are written by the members themselves and appear here as they are received.</p>
+
+      <h3>Lead and coordination</h3>
+      <div class="gls-people">
+        <article class="gls-person lead">
+          <h3>Lukas Rass-Masson</h3>
+          <p class="meta">Professor of Law, Institut de droit privé, Université Toulouse Capitole. Lead of the initiative.</p>
+          <p class="gls-statement">Contribution statement: to be written by Lukas, about 150 words.</p>
+        </article>
+        <article class="gls-person lead">
+          <h3>Pierre-Jean Thil</h3>
+          <p class="meta">Coordinator of the initiative. Doctoral researcher, Institut de droit privé, Université Toulouse Capitole.</p>
+          <p style="margin:0">Coordinates the activities of the initiative with Lukas Rass-Masson and convenes its doctoral seminar. His own research is presented <a href="#thil">below</a>.</p>
+        </article>
+      </div>
+      <p style="margin-top:16px">Each activity or project of the initiative names its own coordinator or convenor, and any member may take one on.</p>
+
+      <h3>Doctoral research</h3>
+      <div class="gls-people">
+        <article class="gls-person" id="thil">
+          <h3>Pierre-Jean Thil</h3>
+          <p class="meta">Doctoral researcher since 2018. Co-supervision with C. Gorriz Lopez. Coordinator of the initiative.</p>
+          <p class="thesis" lang="fr">« L'utilisation des données personnelles par les Fintech et les Big Tech entre concurrence et régulation »</p>
+          <ul class="gls-tags"><li>Data</li><li>Axes 1, 2 and 4</li></ul>
+          <p class="gls-statement">Contribution statement: to be written by Pierre-Jean Thil.</p>
+        </article>
+      </div>
+      <p class="muted" style="margin-top:16px">The other doctoral researchers of the initiative are presented here once each of them has agreed to the wording of their entry.</p>
+    </section>
+
+    <section id="seminar">
+      <h2>Doctoral seminar</h2>
+      <p>The seminar of the initiative meets on the second Monday of each month, from 14:00 to 15:30, from January to June 2027.</p>
+      <div id="sessions">
+        <div class="cv-row" data-date="2027-01-11"><div class="when">11 January 2027</div><div class="what">First session</div></div>
+        <div class="cv-row" data-date="2027-02-08"><div class="when">8 February 2027</div><div class="what">Session 2</div></div>
+        <div class="cv-row" data-date="2027-03-08"><div class="when">8 March 2027</div><div class="what">Session 3</div></div>
+        <div class="cv-row" data-date="2027-04-12"><div class="when">12 April 2027</div><div class="what">Session 4</div></div>
+        <div class="cv-row" data-date="2027-05-10"><div class="when">10 May 2027</div><div class="what">Session 5</div></div>
+        <div class="cv-row" data-date="2027-06-14"><div class="when">14 June 2027</div><div class="what">Session 6</div></div>
+      </div>
+      <p class="muted" style="margin-top:14px">Convenor: Pierre-Jean Thil.<br>Place and programme to be announced. The March and April dates may move.</p>
+    </section>
+
+    <section id="work">
+      <h2>Work and events</h2>
+
+      <h3>Selected work</h3>
+      <ul class="clean">
+        <li><em lang="fr">La multilatéralisation des sources du droit international privé</em>, SFDI/Pedone, 2023.</li>
+        <li>"The Economic Attractiveness of Southeast Asian States through the Prism of International Economic Dispute Settlement Mechanisms", <em>RDAI / International Business Law Journal</em>, 2024.</li>
+        <li><em lang="fr">Le droit spatial saisi par le droit de l'Union européenne</em>, proceedings of the Toulouse conference of 15 November 2023, Bruylant, 2026 (introductory remarks; co-editor).</li>
+        <li>"Cyberspace and International Law", Centre for Studies and Research of the Hague Academy of International Law, 2026, co-directed with Prof. Mohamed S. Helal; publication in preparation.</li>
+        <li><span lang="fr">« Du conflit au dialogue : la fonction dialogique du droit international »</span>, Mélanges Berramdane and Trochu.</li>
+        <li>Article on international arbitration and the space industry, <em>Transnational Dispute Management</em>.</li>
+        <li>Annual chronicle on European Union private international law, <em lang="fr">Journal du droit international</em> (Clunet).</li>
+      </ul>
+      <p>The full list is on the <a href="../publications.html">publications page</a>.</p>
+
+      <h3>Forthcoming</h3>
+      <div class="cv-row"><div class="when">March 2027</div><div class="what"><span lang="fr">« La libre circulation des situations »</span>, colloquium, Université Jean Moulin Lyon 3.</div></div>
+      <div class="cv-row"><div class="when">15 April 2027</div><div class="what">Conference on competition and space, UNIVERSEH (European Space University for Earth and Humanity), Düsseldorf.</div></div>
+    </section>
+
+    <section id="contact-line">
+      <h2>Contact</h2>
+      <p>Lukas Rass-Masson, Institut de droit privé, Université Toulouse Capitole. Address and email are on the <a href="../contact.html">contact page</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Research Initiative "Global Legal Spaces: Discourses and Dialogues" · Institut de droit privé · University of Toulouse / Université Toulouse Capitole · <a href="https://orcid.org/0000-0002-6462-7270" target="_blank" rel="noopener">ORCID 0000-0002-6462-7270</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Mark the next seminar session (a session counts until the end of its day).
+  var today = new Date();
+  var key = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  var rows = document.querySelectorAll('#sessions .cv-row');
+  for (var i = 0; i < rows.length; i++) {
+    if (rows[i].getAttribute('data-date') >= key) {
+      rows[i].classList.add('next');
+      var tag = document.createElement('span');
+      tag.className = 'next-label';
+      tag.textContent = 'Next session';
+      rows[i].querySelector('.what').appendChild(tag);
+      break;
+    }
+  }
+})();
+</script>
+</body>
+</html>
